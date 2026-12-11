@@ -1,0 +1,54 @@
+[project]
+name = "robotledger"
+version = "0.1.0"
+description = "Evidence-backed licence and provenance auditing for robotics datasets"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "typer",
+    "rich",
+    "pydantic",
+    "httpx",
+    "huggingface-hub",
+    "cryptography",
+    "fastapi",
+    "uvicorn",
+    "rfc8785",
+    "sqlalchemy>=2.1.10",
+    "alembic>=1.20.1",
+    "psycopg[binary]>=3.3.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy"]
+parquet = ["polars", "pyarrow", "duckdb"]
+
+[project.scripts]
+robotledger = "robotledger.cli:app"
+lerobot-audit = "robotledger.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/ranajahanzaib/lerobot-training-data-auditor"
+Repository = "https://github.com/ranajahanzaib/lerobot-training-data-auditor"
+Issues = "https://github.com/ranajahanzaib/lerobot-training-data-auditor/issues"
+Changelog = "https://github.com/ranajahanzaib/lerobot-training-data-auditor/blob/main/CHANGELOG.md"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["packages/auditor/robotledger"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "packages/auditor"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+ignore = ["B008"] # Typer uses Option metadata in parameter defaults by design
