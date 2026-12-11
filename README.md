@@ -1,55 +1,115 @@
-# Project Title
+# RobotLedger
 
-[![GitHub license](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](./CONTRIBUTING.md)
+**Know your training data before you train.** RobotLedger is an open-source licensing and provenance auditor for robotics datasets. It separates repository declarations from source evidence and returns `UNKNOWN` when evidence does not support a decision.
 
-One-line description of what this project does and who it's for.
+![RobotLedger Dashboard Overview](docs/screenshots/overview.png)
 
-## Features
+## Why RobotLedger
 
-- Feature one
-- Feature two
-- Feature three
+Robotics datasets on public hubs frequently aggregate episodes, annotations, and media from multiple upstream sources. Hub licence tags alone are repository declarations rather than verified source rights. RobotLedger snapshots immutable revisions, distinguishes publisher/source-issued evidence from repository metadata, and defaults conservatively to `UNKNOWN` (or `NC_BLOCKED` / `GATED`) until qualifying evidence is verified.
 
-## Getting Started
+## Capabilities
 
-### Prerequisites
+- **Hub discovery & revision pinning**: Discover LeRobot-tagged Hugging Face datasets and record immutable revisions and repository metadata.
+- **Metadata-only inspection**: Inspect Hub file-tree metadata without running repository code or downloading training data payloads.
+- **Conservative licence & policy evaluation**: Normalize a bounded set of licence identifiers and evaluate supplied source evidence conservatively.
+- **Provenance, episode & acquisition helpers**: Traverse evidence-backed provenance edges, inspect local LeRobot v2/v3 episode metadata, and plan physical files from explicit selections.
+- **Persistence, API & manifest signing**: Persist audit snapshots with SQLAlchemy and Alembic, expose read-only FastAPI routes, and create or verify detached Ed25519 signatures.
+- **Interactive audit dashboard**: Explore the checked-in top-50 audit snapshot in a responsive React dashboard.
 
-List anything the user needs to have installed before they can use this project.
+> **Current scope:** These components are not yet connected into a complete automated audit workflow. The top-50 report records one revision-pinned source-term finding (`NC_BLOCKED`); 49 repositories remain `UNKNOWN`. All 50 file inventories are incomplete, and episode-source mappings are not verified. The API has no authentication or authorization and is intended for local development. See [limitations](docs/limitations.md) for details.
 
-### Installation
+## Dashboard & Visual Walkthrough
+
+### Search & Policy Filtering
+
+Filter the catalog by repository name, publisher, or Hub licence tag, or isolate `GATED` datasets. Verified non-commercial restrictions surface as `NC_BLOCKED` alongside links to publisher terms.
+
+![Dataset search and policy filtering](docs/screenshots/dataset-filter.png)
+
+### Audit Guarantees & Methodology
+
+The dashboard pairs catalog observations with explicit policy boundaries: Hub tags are treated as declarations, unresolved lineage is never guessed, and only metadata trees are inventoried.
+
+![Audit guarantees and methodology](docs/screenshots/evidence-methodology.png)
+
+## Requirements
+
+- Python 3.11 or newer and [uv](https://docs.astral.sh/uv/)
+- Node.js and [pnpm](https://pnpm.io/)
+
+## Install and Run
 
 ```bash
-# Clone the repository
-git clone https://github.com/username/repo-name.git
-cd repo-name
-
-# Install dependencies
-# add your install command here
+make setup
+make dev
 ```
 
-### Usage
+The dashboard starts at `http://localhost:3000` (or the next available port if 3000 is in use).
+
+To run PostgreSQL and the API locally, copy `.env.example` to `.env`, set `POSTGRES_PASSWORD` to a strong URL-safe local value, and start the services:
 
 ```bash
-# Add your run command here
+docker compose up --build
 ```
 
-## Contributing
+The API is available at `http://localhost:8000`. Both service ports are bound to localhost.
 
-We'd love to accept your patches and contributions to this project. There are just a few guidelines you need to follow.
+## CLI Usage
 
-### [Code of Conduct](./CODE_OF_CONDUCT.md)
+Discover current Hub metadata, audit a repository snapshot, normalize licence identifiers, and render a Markdown report:
 
-This project follows the [Contributor Covenant](https://www.contributor-covenant.org/) as its Code of Conduct, and we expect all project participants to adhere to it. Kindly read the [full guide](./CODE_OF_CONDUCT.md) to understand what actions will not be tolerated.
+```bash
+robotledger discover --limit 50 --out reports/discovery.json
+robotledger audit lerobot/aloha_sim_insertion_human --out reports/audit.json
+robotledger report reports/audit.json --out reports/audit.md
+robotledger license-normalize "cc-by-nc-4.0"
+```
 
-### [Contributing Guide](./CONTRIBUTING.md)
+Example output from `robotledger license-normalize "cc-by-nc-4.0"`:
 
-Read our [contributing guide](./CONTRIBUTING.md) to learn about our development process, how to propose bug fixes and improvements, and how to build and test your changes to the project.
+```json
+{
+  "input": "cc-by-nc-4.0",
+  "spdx": "CC-BY-NC-4.0",
+  "commercial_use": false,
+  "attribution_required": true,
+  "notes": ["NON_COMMERCIAL_RESTRICTION"]
+}
+```
 
-### Issues
+Discovery uses the Hub's reported download ranking at execution time and records the query and observation timestamp. Repository declarations alone do not establish data rights, so an audit without qualifying source evidence remains `UNKNOWN`. Public metadata does not require a token. Set `HF_TOKEN` only for account-authorized operations; RobotLedger does not accept agreements or bypass gated access.
 
-Feel free to submit issues and enhancement requests. Use the template provided when creating an issue to ensure your request is clear and actionable.
+## Sign Manifests
 
-See the open issues for a complete list of proposed features (and known issues).
+```bash
+robotledger keygen
+robotledger sign-manifest examples/training-manifest.json
+robotledger verify-manifest examples/training-manifest.json examples/training-manifest.json.sig.json
+```
+
+Keep private keys outside the repository. A signature proves integrity under its public key; it does not prove legal compliance or signer identity. See [manifest and signing](docs/manifest-specification.md).
+
+## Read-Only API
+
+The FastAPI service (`apps/api/main.py`) exposes read-only endpoints over persisted audit snapshots:
+
+- `GET /health` — liveness check (`{"status": "ok"}`)
+- `GET /ready` — database readiness check (`{"status": "ready"}`)
+- `GET /api/v1/overview` — dataset count, audit count, and verdict breakdown
+- `GET /api/v1/datasets` — cursor-paginated dataset list
+- `GET /api/v1/datasets/{repo_id}/revisions` — observed revisions for a dataset
+- `GET /api/v1/audits` — cursor-paginated audit runs (supports `?repo_id=...`)
+
+## Development Checks
+
+```bash
+make test
+make lint
+make build
+```
+
+See [architecture](docs/architecture.md), [licence resolution](docs/licence-resolution.md), [policy](docs/policy-engine.md), [security](docs/security.md), and [contributing](CONTRIBUTING.md). RobotLedger source code is distributed under the [MIT License](LICENSE). Included third-party material has separate terms listed in [Third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## License & Custom Work
 

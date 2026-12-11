@@ -1,6 +1,6 @@
-Fixes #<issue_number_goes_here>
+Closes #
 
-> It's a good idea to open an issue first for discussion.
+Link a related issue when one exists.
 
 **Description**
 A brief summary of what this PR does and why.
@@ -8,3 +8,4 @@ A brief summary of what this PR does and why.
 - [ ] Tests pass
 - [ ] README updated if needed
 - [ ] No breaking changes (or described below)
+- [ ] No credentials, private keys, or gated dataset contents added
