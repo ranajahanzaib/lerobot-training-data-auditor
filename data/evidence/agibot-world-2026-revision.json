@@ -1,0 +1,16 @@
+{
+  "evidence_id": "agibot-world-2026-revision-95b159a-dataset-terms",
+  "dataset_repo_id": "agibot-world/AgiBotWorld2026",
+  "dataset_revision": "95b159a10305a0385f369aba5d4b16242526d17b",
+  "source_url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026/resolve/95b159a10305a0385f369aba5d4b16242526d17b/README.md",
+  "title": "AgiBot World 2026 dataset card at audited commit",
+  "authority": "PUBLISHER_STATEMENT",
+  "scope": "DATASET",
+  "verification_status": "VERIFIED",
+  "retrieved_at": "2026-12-09T09:32:20.702287+00:00",
+  "content_sha256": "31d00119dc85a58b43bd44ffccfab87d2c9cecd7b483aed737b81995d1e0219b",
+  "excerpt": "All the data and code within this repo are licensed under CC BY-NC-SA 4.0.",
+  "section_reference": "License and Citation",
+  "raw_license_declaration": "CC BY-NC-SA 4.0",
+  "limitation": "This evidence establishes the publisher card declaration at this revision. It does not certify privacy, consent, image rights, or other rights."
+}

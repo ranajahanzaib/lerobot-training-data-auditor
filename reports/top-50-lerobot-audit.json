@@ -1,0 +1,4052 @@
+{
+  "product": "RobotLedger",
+  "title": "Top 50 LeRobot-tagged Hugging Face dataset metadata audit",
+  "query": "https://huggingface.co/api/datasets?filter=lerobot&sort=downloads&direction=-1&limit=50&full=true",
+  "ranking_method": "Hugging Face dataset API filter=lerobot, sort=downloads descending; API-reported download window; returned rank order",
+  "observed_at": "2026-12-09T09:00:27.344767+00:00",
+  "count": 50,
+  "source_terms_resolved": true,
+  "coverage_note": "Hub metadata and repository tree observations. Source terms were independently recorded for 1 of 50 repositories; constituent rights and episode provenance remain unresolved. 1 repository has a revision-pinned publisher statement with a non-commercial restriction; 49 remain UNKNOWN. File inventory is complete for 0 repositories and partial for 50.",
+  "datasets": [
+    {
+      "rank": 1,
+      "repo_id": "agibot-world/AgiBotWorld2026",
+      "publisher": "agibot-world",
+      "revision": "95b159a10305a0385f369aba5d4b16242526d17b",
+      "created_at": "2026-03-11T02:40:06.000Z",
+      "modified_at": "2026-10-24T13:41:37.000Z",
+      "downloads_30d": 5887965,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 108,
+      "hub_license_declaration": "cc-by-nc-sa-4.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "language:en",
+        "license:cc-by-nc-sa-4.0",
+        "size_categories:100K<n<1M",
+        "format:imagefolder",
+        "modality:image",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "agibot",
+        "imitation-learning",
+        "embodied-ai",
+        "lerobot",
+        "real-world",
+        "dual-arm"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026",
+      "hub_api_url": "https://huggingface.co/api/datasets/agibot-world/AgiBotWorld2026/revision/95b159a10305a0385f369aba5d4b16242526d17b",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "NC_BLOCKED",
+      "verdict": "NC_BLOCKED",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NON_COMMERCIAL_RESTRICTION"
+      ],
+      "reasons": [
+        "At least one verified source term conflicts with the selected commercial-training policy."
+      ],
+      "licenses": [
+        {
+          "source_id": "agibot-world/AgiBotWorld2026",
+          "expression": "CC-BY-NC-SA-4.0",
+          "raw_declaration": "CC BY-NC-SA 4.0",
+          "commercial_use": false,
+          "attribution_required": true,
+          "redistribution_allowed": null,
+          "restrictions": [
+            "SHARE_ALIKE_REVIEW",
+            "NON_COMMERCIAL_RESTRICTION"
+          ],
+          "evidence_ids": [
+            "agibot-world-2026-revision-95b159a-dataset-terms"
+          ],
+          "scope": "DATASET",
+          "confidence": "verified-source-statement"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "agibot-world-2026-revision-95b159a-dataset-terms",
+          "url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026/resolve/95b159a10305a0385f369aba5d4b16242526d17b/README.md",
+          "title": "AgiBot World 2026 dataset card at audited commit",
+          "authority": "PUBLISHER_STATEMENT",
+          "scope": "DATASET",
+          "observed_at": "2026-12-09T09:32:20.702287Z",
+          "sha256": "31d00119dc85a58b43bd44ffccfab87d2c9cecd7b483aed737b81995d1e0219b",
+          "excerpt": "All the data and code within this repo are licensed under CC BY-NC-SA 4.0.",
+          "section_reference": "License and Citation",
+          "revision": "95b159a10305a0385f369aba5d4b16242526d17b",
+          "verification_status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "repo_id": "axisrobotics/Franka-Datasets-v2",
+      "publisher": "axisrobotics",
+      "revision": "04e9492fc1864aabc665540f60f30f5fdb225a2e",
+      "created_at": "2026-07-13T06:29:19.000Z",
+      "modified_at": "2026-11-01T23:04:26.000Z",
+      "downloads_30d": 1982530,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 3,
+      "hub_license_declaration": null,
+      "gated": false,
+      "tags": [
+        "language:en",
+        "modality:video",
+        "arxiv:2610.18869",
+        "arxiv:2607.21588",
+        "region:us",
+        "robotics",
+        "franka",
+        "simulation",
+        "lerobot",
+        "imitation-learning",
+        "vision-language-action",
+        "robot-manipulation"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/axisrobotics/Franka-Datasets-v2",
+      "hub_api_url": "https://huggingface.co/api/datasets/axisrobotics/Franka-Datasets-v2/revision/04e9492fc1864aabc665540f60f30f5fdb225a2e",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 3,
+      "repo_id": "DAGroup-PKU/Open-HumanWAM-50K",
+      "publisher": "DAGroup-PKU",
+      "revision": "9da483ca2e22fcd936e9f92da91806cf4de7a899",
+      "created_at": "2026-11-03T07:54:48.000Z",
+      "modified_at": "2026-11-11T12:36:44.000Z",
+      "downloads_30d": 1526713,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 34,
+      "hub_license_declaration": "apache-2.0",
+      "gated": "auto",
+      "tags": [
+        "task_categories:robotics",
+        "license:apache-2.0",
+        "size_categories:10M<n<100M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "modality:video",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2611.06817",
+        "region:us",
+        "egocentric-video",
+        "hand-motion",
+        "lerobot",
+        "robot-learning",
+        "embodied-ai",
+        "bimanual-manipulation",
+        "world-action-model"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K",
+      "hub_api_url": "https://huggingface.co/api/datasets/DAGroup-PKU/Open-HumanWAM-50K/revision/9da483ca2e22fcd936e9f92da91806cf4de7a899",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 4,
+      "repo_id": "HubLabs/HubEgo-100K",
+      "publisher": "HubLabs",
+      "revision": "0bb57e706285b299d3dff9a0082f48cb3882ba79",
+      "created_at": "2026-11-12T16:49:09.000Z",
+      "modified_at": "2026-12-08T15:04:28.000Z",
+      "downloads_30d": 1040774,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 94,
+      "hub_license_declaration": "cc-by-4.0",
+      "gated": "auto",
+      "tags": [
+        "task_categories:robotics",
+        "task_categories:video-classification",
+        "task_categories:video-text-to-text",
+        "source_datasets:original",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2611.21938",
+        "region:eu",
+        "LeRobot",
+        "robotics",
+        "egocentric",
+        "manipulation",
+        "dexterous-manipulation",
+        "imitation-learning",
+        "embodied-ai",
+        "physical-ai",
+        "vla",
+        "world-model",
+        "robot-learning",
+        "egocentric-video",
+        "first-person",
+        "hand-object-interaction",
+        "human-demonstrations",
+        "imu",
+        "video",
+        "lerobot",
+        "skilled-work",
+        "manual-work",
+        "datasets"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+      "hub_api_url": "https://huggingface.co/api/datasets/HubLabs/HubEgo-100K/revision/0bb57e706285b299d3dff9a0082f48cb3882ba79",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 5,
+      "repo_id": "Sharpa-Robotics/SharpaDex-v1.0",
+      "publisher": "Sharpa-Robotics",
+      "revision": "549f933019c4bbe0c7fe3788c8a1a1005b88d9ef",
+      "created_at": "2026-09-28T08:59:38.000Z",
+      "modified_at": "2026-11-11T19:22:51.000Z",
+      "downloads_30d": 954608,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 48,
+      "hub_license_declaration": "cc-by-nc-4.0",
+      "gated": false,
+      "tags": [
+        "license:cc-by-nc-4.0",
+        "size_categories:100K<n<1M",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "lerobot",
+        "imitation-learning",
+        "visuomotor-learning",
+        "tactile-sensing",
+        "dexterous-manipulation",
+        "bimanual-manipulation",
+        "language-conditioned-robotics"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0",
+      "hub_api_url": "https://huggingface.co/api/datasets/Sharpa-Robotics/SharpaDex-v1.0/revision/549f933019c4bbe0c7fe3788c8a1a1005b88d9ef",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 6,
+      "repo_id": "challenge-2026/challenge_data",
+      "publisher": "challenge-2026",
+      "revision": "3ea5d89d6ad6025841c736ecab6d7ab931fd87cf",
+      "created_at": "2026-08-06T10:24:43.000Z",
+      "modified_at": "2026-09-23T10:54:48.000Z",
+      "downloads_30d": 883966,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 10,
+      "hub_license_declaration": "cc-by-sa-4.0",
+      "gated": false,
+      "tags": [
+        "language:en",
+        "language:zh",
+        "license:cc-by-sa-4.0",
+        "size_categories:100K<n<1M",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2609.03591",
+        "region:us",
+        "robotics",
+        "manipulation",
+        "household",
+        "bimanual-robot",
+        "lerobot"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/challenge-2026/challenge_data",
+      "hub_api_url": "https://huggingface.co/api/datasets/challenge-2026/challenge_data/revision/3ea5d89d6ad6025841c736ecab6d7ab931fd87cf",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 7,
+      "repo_id": "behavior-1k/2026-challenge-demos",
+      "publisher": "behavior-1k",
+      "revision": "4f50b44796641a4d526a19d9aeadc8aa51e2f2c2",
+      "created_at": "2026-06-30T06:10:58.000Z",
+      "modified_at": "2026-08-05T07:46:42.000Z",
+      "downloads_30d": 126063,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 14,
+      "hub_license_declaration": "mit",
+      "gated": false,
+      "tags": [
+        "license:mit",
+        "modality:video",
+        "region:us",
+        "lerobot",
+        "lerobot-v3",
+        "behavior-1k",
+        "omnigibson",
+        "robotics",
+        "imitation-learning",
+        "embodied-ai",
+        "manipulation"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos",
+      "hub_api_url": "https://huggingface.co/api/datasets/behavior-1k/2026-challenge-demos/revision/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 8,
+      "repo_id": "flex-pi/robotwin_3d",
+      "publisher": "flex-pi",
+      "revision": "bee164afe94041d8c3d7dd1203725c41163fc3f4",
+      "created_at": "2026-08-18T23:27:10.000Z",
+      "modified_at": "2026-08-24T19:09:32.000Z",
+      "downloads_30d": 120688,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 1,
+      "hub_license_declaration": null,
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:timeseries",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2506.18088",
+        "region:us",
+        "robotics",
+        "lerobot",
+        "robotwin",
+        "manipulation",
+        "bimanual",
+        "depth",
+        "rgbd"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/flex-pi/robotwin_3d",
+      "hub_api_url": "https://huggingface.co/api/datasets/flex-pi/robotwin_3d/revision/bee164afe94041d8c3d7dd1203725c41163fc3f4",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 9,
+      "repo_id": "Cyan666/HandsOn-Datasets",
+      "publisher": "Cyan666",
+      "revision": "7e19e2675464ebff9742923b20267e5af5ad645e",
+      "created_at": "2026-10-14T15:57:55.000Z",
+      "modified_at": "2026-11-08T10:12:09.000Z",
+      "downloads_30d": 77106,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 6,
+      "hub_license_declaration": "mit",
+      "gated": false,
+      "tags": [
+        "language:en",
+        "license:mit",
+        "size_categories:1M<n<10M",
+        "arxiv:2610.26765",
+        "region:us",
+        "robotics",
+        "dexterous-manipulation",
+        "imitation-learning",
+        "simulation",
+        "lerobot"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/Cyan666/HandsOn-Datasets",
+      "hub_api_url": "https://huggingface.co/api/datasets/Cyan666/HandsOn-Datasets/revision/7e19e2675464ebff9742923b20267e5af5ad645e",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 10,
+      "repo_id": "simple-world-lab/HiFi-UMI-2K",
+      "publisher": "simple-world-lab",
+      "revision": "a53b7b5784afdd50b2fda9195c9f724ef75ffdaf",
+      "created_at": "2026-07-19T06:40:17.000Z",
+      "modified_at": "2026-07-29T02:17:44.000Z",
+      "downloads_30d": 67986,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 58,
+      "hub_license_declaration": "cc-by-4.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:100M<n<1B",
+        "format:parquet",
+        "modality:tabular",
+        "modality:timeseries",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2607.25895",
+        "region:us",
+        "robotics",
+        "robot-learning",
+        "robot-manipulation",
+        "imitation-learning",
+        "vision-language-action",
+        "world-action-model",
+        "multimodal",
+        "video",
+        "lerobot",
+        "umi",
+        "arxiv:2607.25895"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/simple-world-lab/HiFi-UMI-2K",
+      "hub_api_url": "https://huggingface.co/api/datasets/simple-world-lab/HiFi-UMI-2K/revision/a53b7b5784afdd50b2fda9195c9f724ef75ffdaf",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 11,
+      "repo_id": "nvidia/PhysicalAI-Human-1M-100K",
+      "publisher": "nvidia",
+      "revision": "7e312e654818d1e0d3ebec3b78e50ee833b429f8",
+      "created_at": "2026-11-04T22:32:05.000Z",
+      "modified_at": "2026-11-07T01:51:33.000Z",
+      "downloads_30d": 62683,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 123,
+      "hub_license_declaration": "cc-by-4.0",
+      "gated": false,
+      "tags": [
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "modality:image",
+        "modality:tabular",
+        "modality:text",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "physical-ai",
+        "egocentric-video",
+        "human-demonstrations",
+        "stereo",
+        "hand-tracking",
+        "lerobot"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
+      "hub_api_url": "https://huggingface.co/api/datasets/nvidia/PhysicalAI-Human-1M-100K/revision/7e312e654818d1e0d3ebec3b78e50ee833b429f8",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 12,
+      "repo_id": "andlyu/Public-YAM-runs",
+      "publisher": "andlyu",
+      "revision": "27a8091769ae770d0ce4277511d79baa48160081",
+      "created_at": "2026-09-07T02:33:28.000Z",
+      "modified_at": "2026-12-09T08:33:27.000Z",
+      "downloads_30d": 57462,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": null,
+      "gated": false,
+      "tags": [
+        "language:en",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "bimanual",
+        "yam",
+        "lerobot"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2565,
+          "type": "file",
+          "oid": "437545a2812ffa591b529d460f85dff9caeda1fd"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 6700,
+          "type": "file",
+          "oid": "a5893d114336a758b76146d6741c21da782b8ab0"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/andlyu/Public-YAM-runs",
+      "hub_api_url": "https://huggingface.co/api/datasets/andlyu/Public-YAM-runs/revision/27a8091769ae770d0ce4277511d79baa48160081",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 13,
+      "repo_id": "behavior-spatial-benchmark/BEHAVIOR-Spatial",
+      "publisher": "behavior-spatial-benchmark",
+      "revision": "c323605279bd211cbc658e18634aecaae9c3371a",
+      "created_at": "2026-10-28T21:10:48.000Z",
+      "modified_at": "2026-11-02T20:29:22.000Z",
+      "downloads_30d": 57076,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "mit",
+      "gated": false,
+      "tags": [
+        "task_categories:visual-question-answering",
+        "task_categories:robotics",
+        "license:mit",
+        "arxiv:2610.34051",
+        "region:us",
+        "spatial-reasoning",
+        "embodied-ai",
+        "behavior-1k",
+        "lerobot",
+        "arxiv:2610.34051"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/behavior-spatial-benchmark/BEHAVIOR-Spatial",
+      "hub_api_url": "https://huggingface.co/api/datasets/behavior-spatial-benchmark/BEHAVIOR-Spatial/revision/c323605279bd211cbc658e18634aecaae9c3371a",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 14,
+      "repo_id": "nvidia/video-to-data-robot-dexterity-task-library-and-dataset",
+      "publisher": "nvidia",
+      "revision": "2376c2eb477685ac5da47d3b634fbed31c0ccef5",
+      "created_at": "2026-08-06T22:32:04.000Z",
+      "modified_at": "2026-08-21T18:09:35.000Z",
+      "downloads_30d": 51269,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 13,
+      "hub_license_declaration": "cc-by-4.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:cc-by-4.0",
+        "region:us",
+        "robotics",
+        "manipulation",
+        "bimanual",
+        "lerobot",
+        "motion-retargeting",
+        "synthetic"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/nvidia/video-to-data-robot-dexterity-task-library-and-dataset",
+      "hub_api_url": "https://huggingface.co/api/datasets/nvidia/video-to-data-robot-dexterity-task-library-and-dataset/revision/2376c2eb477685ac5da47d3b634fbed31c0ccef5",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 15,
+      "repo_id": "lerobot/abc_130k_v3_train",
+      "publisher": "lerobot",
+      "revision": "68651e4929d9fb00f798937b2d62617cab5c771d",
+      "created_at": "2026-06-29T20:42:53.000Z",
+      "modified_at": "2026-06-29T21:35:05.000Z",
+      "downloads_30d": 50926,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 1,
+      "hub_license_declaration": "apache-2.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:apache-2.0",
+        "size_categories:100M<n<1B",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "modality:timeseries",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "LeRobot",
+        "lerobot",
+        "abc-130k",
+        "bimanual",
+        "yam"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/lerobot/abc_130k_v3_train",
+      "hub_api_url": "https://huggingface.co/api/datasets/lerobot/abc_130k_v3_train/revision/68651e4929d9fb00f798937b2d62617cab5c771d",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 16,
+      "repo_id": "OpenGalaxea/Galaxea-Open-World-Dataset",
+      "publisher": "OpenGalaxea",
+      "revision": "df670d8dc3f2b369f55d28a3428b8639f0dab37d",
+      "created_at": "2025-08-23T08:09:34.000Z",
+      "modified_at": "2026-04-17T06:26:22.000Z",
+      "downloads_30d": 42669,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 58,
+      "hub_license_declaration": "cc-by-nc-sa-4.0",
+      "gated": "auto",
+      "tags": [
+        "language:en",
+        "language:zh",
+        "license:cc-by-nc-sa-4.0",
+        "size_categories:n>1T",
+        "modality:video",
+        "arxiv:2509.00576",
+        "region:us",
+        "robotics",
+        "real-world",
+        "dual-arm",
+        "whole body control",
+        "manipulation",
+        "lerobot"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 1355165,
+          "type": "file",
+          "oid": "c06fae5732e80953c23bfeb018503f5c81c01f6c"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 8589,
+          "type": "file",
+          "oid": "d6031cbcf3fadf5c36d17cce241e550f83143091"
+        },
+        {
+          "path": "demo.mp4",
+          "size_bytes": 85098224,
+          "type": "file",
+          "oid": "c0624264ae62b4cd73552ab0484a811420a931bd"
+        },
+        {
+          "path": "lerobot/Adjust_The_Air_Conditioner_Temperature_20250711_006.tar.gz",
+          "size_bytes": 6321717451,
+          "type": "file",
+          "oid": "e3537b687380c63883dbac665a5c6c56a2669365"
+        },
+        {
+          "path": "lerobot/Arrange_Fruits_20250819_011.tar.gz",
+          "size_bytes": 16415968835,
+          "type": "file",
+          "oid": "ec01a1b62babafa718da3749b5e51a261598e15b"
+        },
+        {
+          "path": "lerobot/Arrange_Mineral_Water_Bottles_On_The_Desk_20250721_008.tar.gz",
+          "size_bytes": 6782175231,
+          "type": "file",
+          "oid": "da14820b69663cc8e1bd8f75126b298fd2dc6dcb"
+        },
+        {
+          "path": "lerobot/Arrange_Sofa_Cushions_20250708_006.tar.gz",
+          "size_bytes": 20238787053,
+          "type": "file",
+          "oid": "13172377a8d4cca087587c15cd64eabae79b4d8e"
+        },
+        {
+          "path": "lerobot/Arrange_Sofa_Cushions_20250804_012.tar.gz",
+          "size_bytes": 12527083579,
+          "type": "file",
+          "oid": "baf7a81df52a38a19d12a6f2e102e5348619e3f3"
+        },
+        {
+          "path": "lerobot/Arrange_The_Fruits_20250716_006.tar.gz",
+          "size_bytes": 10168122914,
+          "type": "file",
+          "oid": "58fc6404b146af6f456426642b8796cb97400402"
+        },
+        {
+          "path": "lerobot/Arrange_The_Fruits_20250731_012.tar.gz",
+          "size_bytes": 10591829156,
+          "type": "file",
+          "oid": "0211a031964cbd272d16f60b102786e9e321277d"
+        },
+        {
+          "path": "lerobot/Arrange_The_Fruits_20250822_013.tar.gz",
+          "size_bytes": 4101961318,
+          "type": "file",
+          "oid": "5f132bf3331b00784cee80747f911c6faf966221"
+        },
+        {
+          "path": "lerobot/Arrange_The_Sofa_Cushions_20250722_008.tar.gz",
+          "size_bytes": 5441016852,
+          "type": "file",
+          "oid": "8fa0bcc59c64de2f95c3305e1382d33abd828b67"
+        },
+        {
+          "path": "lerobot/Arrange_The_Tray_20250725_010.tar.gz",
+          "size_bytes": 3255160811,
+          "type": "file",
+          "oid": "86134d0a51f748eff42b366ad28cfb2f7cb149f1"
+        },
+        {
+          "path": "lerobot/Arrange_The_Tray_20250804_012.tar.gz",
+          "size_bytes": 7263391419,
+          "type": "file",
+          "oid": "61c3b0ffef63c3ec9230116f105ca8d204b965cd"
+        },
+        {
+          "path": "lerobot/Arrange_The_Tray_20250822_013.tar.gz",
+          "size_bytes": 2945644476,
+          "type": "file",
+          "oid": "091ae518efb31399a66b3a4dd4b33193da789582"
+        },
+        {
+          "path": "lerobot/Arrange_Throw_Pillows_On_Living_Room_Sofa_20250624_002.tar.gz",
+          "size_bytes": 13177226067,
+          "type": "file",
+          "oid": "869513950ba881373c0a6191d07c2e0db43481d4"
+        },
+        {
+          "path": "lerobot/Arrange_Toiletries_20250731_012.tar.gz",
+          "size_bytes": 2921741204,
+          "type": "file",
+          "oid": "e13b0456dd2ba3deaaf5f16f738bc55299b7057b"
+        },
+        {
+          "path": "lerobot/Bedside_Console_With_Switch_Panel20250624_002.tar.gz",
+          "size_bytes": 10881885424,
+          "type": "file",
+          "oid": "d91a6a5841ec38f5292732edee538da175f25e36"
+        },
+        {
+          "path": "lerobot/Boil_The_Water_20250714_006.tar.gz",
+          "size_bytes": 19225380882,
+          "type": "file",
+          "oid": "f795a4f5ed1172d7f3331d64d86a120b83b98d91"
+        },
+        {
+          "path": "lerobot/Boil_The_Water_20250801_012.tar.gz",
+          "size_bytes": 12348539542,
+          "type": "file",
+          "oid": "40c7a52eea1b5188378fb251d219a58c84f88a7a"
+        },
+        {
+          "path": "lerobot/Chair_Push_And_Place_20250709_006.tar.gz",
+          "size_bytes": 8021712169,
+          "type": "file",
+          "oid": "10177e8bbc2ab6d1565ded400978f40db1e6bfda"
+        },
+        {
+          "path": "lerobot/Chair_Push_And_Place_20250719_008.tar.gz",
+          "size_bytes": 5844737648,
+          "type": "file",
+          "oid": "2623efe19a1c10a0a10bff75a8cba3c35a4887b3"
+        },
+        {
+          "path": "lerobot/Chair_Push_And_Place_20250801_012.tar.gz",
+          "size_bytes": 1867155919,
+          "type": "file",
+          "oid": "7ab1ec45e6ea2627b84c779c7919966048820571"
+        },
+        {
+          "path": "lerobot/Check_Out_At_Self-checkout_Counter_20250607_003.tar.gz",
+          "size_bytes": 22195134412,
+          "type": "file",
+          "oid": "b00266def1f3260f19ef3959a0f16060abdbe257"
+        },
+        {
+          "path": "lerobot/Clean_Cutting_Board_20250627_002.tar.gz",
+          "size_bytes": 12200638080,
+          "type": "file",
+          "oid": "1ab3c8e4adb0c72d3ff5e14005d8abff1e4e6a62"
+        },
+        {
+          "path": "lerobot/Clean_The_Chopping_Board_20250722_008.tar.gz",
+          "size_bytes": 5296146629,
+          "type": "file",
+          "oid": "22c522d516ab2ccaff4c27e4b25302604ce0c41f"
+        },
+        {
+          "path": "lerobot/Clean_The_Cutting_Board_20250711_006.tar.gz",
+          "size_bytes": 5375203383,
+          "type": "file",
+          "oid": "a326f55fb5506aa2da4315330684947fc2a32e84"
+        },
+        {
+          "path": "lerobot/Clean_The_Cutting_Board_20250804_012.tar.gz",
+          "size_bytes": 7829958863,
+          "type": "file",
+          "oid": "234a53a8293c2ff5e8a726cafd9d2a1acf37bb6f"
+        },
+        {
+          "path": "lerobot/Clean_The_Mirror_20250714_006.tar.gz",
+          "size_bytes": 3607653825,
+          "type": "file",
+          "oid": "424f07f5f7159da3c2f7c7e930fe1b29daf91321"
+        },
+        {
+          "path": "lerobot/Clean_The_Mirror_20250731_012.tar.gz",
+          "size_bytes": 1772790770,
+          "type": "file",
+          "oid": "4e57b32c71bfabc2386d2e76be2a0d0b91ae2ad0"
+        },
+        {
+          "path": "lerobot/Clean_The_Sink_20250710_006.tar.gz",
+          "size_bytes": 5486996300,
+          "type": "file",
+          "oid": "0fe31e32d9a3466d03a66213f996869eb3ae0f6d"
+        },
+        {
+          "path": "lerobot/Clean_The_Sink_20250721_008.tar.gz",
+          "size_bytes": 4654270189,
+          "type": "file",
+          "oid": "083da2e9432c3f5fe343e13cefd73311f837c2e5"
+        },
+        {
+          "path": "lerobot/Clean_The_Sink_20250730_012.tar.gz",
+          "size_bytes": 2346269258,
+          "type": "file",
+          "oid": "63823ed4bcf1bf770e0aab9cd8dcf58e3f6d7725"
+        },
+        {
+          "path": "lerobot/Clean_The_Sofa20250627_002.tar.gz",
+          "size_bytes": 29620646066,
+          "type": "file",
+          "oid": "f4ce021f3f4f232e3e876d2bd649c635328f10a9"
+        },
+        {
+          "path": "lerobot/Clean_The_Toilet20250618_001.tar.gz",
+          "size_bytes": 7935388541,
+          "type": "file",
+          "oid": "ca64ac363d70f349d2e4a404cd02bd685de41dd8"
+        },
+        {
+          "path": "lerobot/Clean_Toilet_20250625_002.tar.gz",
+          "size_bytes": 21128767509,
+          "type": "file",
+          "oid": "5843b6781bdcc9b3b26bed6bb468babe69b5d1e7"
+        },
+        {
+          "path": "lerobot/Clothes_Into_The_Basket_20250728_010.tar.gz",
+          "size_bytes": 5563068888,
+          "type": "file",
+          "oid": "7dd80250b39585cdcd567b51e4b3f14fc3ec6efd"
+        },
+        {
+          "path": "lerobot/Collect_Juice_20250621_001.tar.gz",
+          "size_bytes": 10471939651,
+          "type": "file",
+          "oid": "50ffefb661f7029ee730929c9594b5cbe505ffa4"
+        },
+        {
+          "path": "lerobot/Connect_Router_Cables_20250625_002.tar.gz",
+          "size_bytes": 19418903631,
+          "type": "file",
+          "oid": "9f3513ddd97f88d3f59b2b7158592dfd43ef6ab9"
+        },
+        {
+          "path": "lerobot/Cooking_Food_In_An_Air_Fryer_20250719_008.tar.gz",
+          "size_bytes": 7787005425,
+          "type": "file",
+          "oid": "760e5c93bb0f3e812ae14dca4ae87039536c77b2"
+        },
+        {
+          "path": "lerobot/Cooking_Food_In_An_Air_Fryer_20250801_012.tar.gz",
+          "size_bytes": 10789721021,
+          "type": "file",
+          "oid": "f74484ad70cddffff9b2e351505e00c68ba5d19d"
+        },
+        {
+          "path": "lerobot/Desktop_Garbage_Decluttering_20250712_006.tar.gz",
+          "size_bytes": 10959298748,
+          "type": "file",
+          "oid": "7a3fe9d0bd262761f6d9b53555531945c007b1f0"
+        },
+        {
+          "path": "lerobot/Desktop_Garbage_Organizing20250721_008.tar.gz",
+          "size_bytes": 7436278976,
+          "type": "file",
+          "oid": "2a5b278b0af9c1e8669d8bb7b4626668ec921203"
+        },
+        {
+          "path": "lerobot/Desktop_Trash_Disposal_20250729_011.tar.gz",
+          "size_bytes": 52541025555,
+          "type": "file",
+          "oid": "953232e867670cafe2afdee3c62c89d73adb2db8"
+        },
+        {
+          "path": "lerobot/Dispose_Of_Garbage_In_The_Trash_Can.tar.gz",
+          "size_bytes": 6478404503,
+          "type": "file",
+          "oid": "97c90ac212f2d2f9ab4eee28df60b6b649446a57"
+        },
+        {
+          "path": "lerobot/Dispose_Of_Leftover_Food_20250626_002.tar.gz",
+          "size_bytes": 13357931534,
+          "type": "file",
+          "oid": "3034a62433150ff91744ca38eafb4c8843b3bf8e"
+        },
+        {
+          "path": "lerobot/Doll_Storage_20250731_012.tar.gz",
+          "size_bytes": 5564345737,
+          "type": "file",
+          "oid": "ffd663618cfe43eef523cb81413352a70cdd5901"
+        },
+        {
+          "path": "lerobot/Dry_Clothes_In_A_Dryer_20250619_001.tar.gz",
+          "size_bytes": 13939038257,
+          "type": "file",
+          "oid": "0dbd3112b56caf05526ecc4207140c13788a7420"
+        },
+        {
+          "path": "lerobot/Egg_Placement20250703_002.tar.gz",
+          "size_bytes": 20735127965,
+          "type": "file",
+          "oid": "9d5df968760542d6d06a0d3f1ebaa5a66837d8f6"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset",
+      "hub_api_url": "https://huggingface.co/api/datasets/OpenGalaxea/Galaxea-Open-World-Dataset/revision/df670d8dc3f2b369f55d28a3428b8639f0dab37d",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 17,
+      "repo_id": "AmurBear/SUDA-400K",
+      "publisher": "AmurBear",
+      "revision": "f563b5d32c7529acb75554684dd589d64dd7335b",
+      "created_at": "2026-12-02T04:27:23.000Z",
+      "modified_at": "2026-12-08T01:09:34.000Z",
+      "downloads_30d": 38605,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": null,
+      "gated": "manual",
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:tabular",
+        "modality:text",
+        "modality:video",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "lerobot",
+        "simulation",
+        "video",
+        "visual-language-navigation"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/AmurBear/SUDA-400K",
+      "hub_api_url": "https://huggingface.co/api/datasets/AmurBear/SUDA-400K/revision/f563b5d32c7529acb75554684dd589d64dd7335b",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 18,
+      "repo_id": "X-Humanoid/RoboGene",
+      "publisher": "X-Humanoid",
+      "revision": "d83ccea7ceffd0fc0ef1fd22f7cb95d1b720a147",
+      "created_at": "2026-03-12T02:35:30.000Z",
+      "modified_at": "2026-11-01T19:12:15.000Z",
+      "downloads_30d": 30052,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "apache-2.0",
+      "gated": false,
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:n<1K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2602.16444",
+        "region:us",
+        "robotics",
+        "vla-model",
+        "embodied-ai",
+        "task-generation",
+        "humanoid-robots",
+        "lerobot",
+        "pytorch",
+        "agentic-framework"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/X-Humanoid/RoboGene",
+      "hub_api_url": "https://huggingface.co/api/datasets/X-Humanoid/RoboGene/revision/d83ccea7ceffd0fc0ef1fd22f7cb95d1b720a147",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 19,
+      "repo_id": "typoverflow/abc_130k_train",
+      "publisher": "typoverflow",
+      "revision": "c09e27957c0bd65484fa800561502c212f4499b9",
+      "created_at": "2026-07-29T01:52:26.000Z",
+      "modified_at": "2026-07-29T05:50:16.000Z",
+      "downloads_30d": 25016,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "apache-2.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:apache-2.0",
+        "size_categories:100M<n<1B",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "modality:timeseries",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "LeRobot",
+        "lerobot",
+        "abc-130k",
+        "bimanual",
+        "yam"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/typoverflow/abc_130k_train",
+      "hub_api_url": "https://huggingface.co/api/datasets/typoverflow/abc_130k_train/revision/c09e27957c0bd65484fa800561502c212f4499b9",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 20,
+      "repo_id": "airoa-org/airoa-moma-5k",
+      "publisher": "airoa-org",
+      "revision": "2681f223af815be0465189103f198ae97cd694c3",
+      "created_at": "2026-07-31T07:03:36.000Z",
+      "modified_at": "2026-08-03T06:43:39.000Z",
+      "downloads_30d": 23196,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 16,
+      "hub_license_declaration": "other",
+      "gated": "auto",
+      "tags": [
+        "language:en",
+        "license:other",
+        "size_categories:1K<n<10K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2509.25032",
+        "region:us",
+        "robotics",
+        "mobile-manipulation",
+        "imitation-learning",
+        "teleoperation",
+        "lerobot",
+        "hsr",
+        "force-torque",
+        "airoa"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        },
+        {
+          "path": "LICENSE.ja.md",
+          "size_bytes": 7826,
+          "type": "file",
+          "oid": "476c78368f94bf9d8797042b4ad6b9d5743ec87d"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 26362,
+          "type": "file",
+          "oid": "19331b85ba6bddcbde75b54fda4af31418a25dc0"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "size_bytes": 29074861,
+          "type": "file",
+          "oid": "e21616cdf6b089826f832412a1973651dd59d9f1"
+        },
+        {
+          "path": "data/chunk-000/file-001.parquet",
+          "size_bytes": 32326956,
+          "type": "file",
+          "oid": "c6b2bd0278c53d008df8e9a5200df3d94d3a5812"
+        },
+        {
+          "path": "data/chunk-000/file-002.parquet",
+          "size_bytes": 29608359,
+          "type": "file",
+          "oid": "2b07d84a06bc2a93cfa2735fcec85d2c3569116d"
+        },
+        {
+          "path": "data/chunk-000/file-003.parquet",
+          "size_bytes": 29760492,
+          "type": "file",
+          "oid": "9c3626df7da7991ded125807c4203f96eb5d66f5"
+        },
+        {
+          "path": "data/chunk-000/file-004.parquet",
+          "size_bytes": 29130610,
+          "type": "file",
+          "oid": "7acc76782439d8db08864403caea1409c0fdeb10"
+        },
+        {
+          "path": "data/chunk-000/file-005.parquet",
+          "size_bytes": 29226212,
+          "type": "file",
+          "oid": "3fc5d8c3408372fb0f070308053e3c489148c712"
+        },
+        {
+          "path": "data/chunk-000/file-006.parquet",
+          "size_bytes": 30420286,
+          "type": "file",
+          "oid": "b41a4bf39a5ffc243867745a4f160fd2535835e8"
+        },
+        {
+          "path": "data/chunk-000/file-007.parquet",
+          "size_bytes": 29985749,
+          "type": "file",
+          "oid": "c12223997bdd1cee92250ddf20cd742971247e3f"
+        },
+        {
+          "path": "data/chunk-000/file-008.parquet",
+          "size_bytes": 26074798,
+          "type": "file",
+          "oid": "c87d7b90c767cb041a36bbbed0e9d00064232b43"
+        },
+        {
+          "path": "data/chunk-000/file-009.parquet",
+          "size_bytes": 28971942,
+          "type": "file",
+          "oid": "095f63f546ae2b72c89306acbbe1e5373013ee23"
+        },
+        {
+          "path": "data/chunk-000/file-010.parquet",
+          "size_bytes": 30535535,
+          "type": "file",
+          "oid": "156ee57863a7a2896f74eec31bd12f16c890b927"
+        },
+        {
+          "path": "data/chunk-000/file-011.parquet",
+          "size_bytes": 29912825,
+          "type": "file",
+          "oid": "7f48613dce3da3b84e61dde05c6ae0f5a18b574f"
+        },
+        {
+          "path": "data/chunk-000/file-012.parquet",
+          "size_bytes": 29490568,
+          "type": "file",
+          "oid": "ab6d172b6b265c6dd32f330d29ab84556ceb8762"
+        },
+        {
+          "path": "data/chunk-000/file-013.parquet",
+          "size_bytes": 29479887,
+          "type": "file",
+          "oid": "7586bda5f2126086f13d56636d2baa2e0eeff701"
+        },
+        {
+          "path": "data/chunk-000/file-014.parquet",
+          "size_bytes": 29515542,
+          "type": "file",
+          "oid": "5a9529624152b7ffca823cc1440738c1b46c5ce1"
+        },
+        {
+          "path": "data/chunk-000/file-015.parquet",
+          "size_bytes": 29703263,
+          "type": "file",
+          "oid": "3460bbbe8ee4c9ba74e876bb3f4d399e479ae3a4"
+        },
+        {
+          "path": "data/chunk-000/file-016.parquet",
+          "size_bytes": 28394677,
+          "type": "file",
+          "oid": "e975f65db916506a686bff4967a57a429fbbfb1e"
+        },
+        {
+          "path": "data/chunk-000/file-017.parquet",
+          "size_bytes": 29292864,
+          "type": "file",
+          "oid": "ebf70ca88275ddc7bb530850a472615e36f69938"
+        },
+        {
+          "path": "data/chunk-000/file-018.parquet",
+          "size_bytes": 29420257,
+          "type": "file",
+          "oid": "28ca30be454f9e2c1efc545e5e8114076e8c7a1c"
+        },
+        {
+          "path": "data/chunk-000/file-019.parquet",
+          "size_bytes": 31196408,
+          "type": "file",
+          "oid": "aebd5132807bd76b81df42abe628214666b78615"
+        },
+        {
+          "path": "data/chunk-000/file-020.parquet",
+          "size_bytes": 29109332,
+          "type": "file",
+          "oid": "83ef1ce40a9f7a175ee96f74b0496002aac82bfc"
+        },
+        {
+          "path": "data/chunk-000/file-021.parquet",
+          "size_bytes": 31205366,
+          "type": "file",
+          "oid": "dc8e2f25033f1a70683eec7a59e0d55d3c277034"
+        },
+        {
+          "path": "data/chunk-000/file-022.parquet",
+          "size_bytes": 29563761,
+          "type": "file",
+          "oid": "e44488c0653bc12a990d3edfeff6162a2617823c"
+        },
+        {
+          "path": "data/chunk-000/file-023.parquet",
+          "size_bytes": 29661291,
+          "type": "file",
+          "oid": "3bb4d751113e94cfd5a8f10a8022290d068490c1"
+        },
+        {
+          "path": "data/chunk-000/file-024.parquet",
+          "size_bytes": 28615427,
+          "type": "file",
+          "oid": "3b0024bab551c0bfb8b377650777c20d3f1bff7f"
+        },
+        {
+          "path": "data/chunk-000/file-025.parquet",
+          "size_bytes": 27816304,
+          "type": "file",
+          "oid": "e06d9b4762c354c75369d20b01422779915bbf44"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/airoa-org/airoa-moma-5k",
+      "hub_api_url": "https://huggingface.co/api/datasets/airoa-org/airoa-moma-5k/revision/2681f223af815be0465189103f198ae97cd694c3",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 21,
+      "repo_id": "NeoteAIEmbodied/OpenNeoData",
+      "publisher": "NeoteAIEmbodied",
+      "revision": "cd440d2b9bba9fed7bf30c4040c22ee14ca52aa0",
+      "created_at": "2026-07-15T03:23:48.000Z",
+      "modified_at": "2026-11-23T10:10:49.000Z",
+      "downloads_30d": 22884,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 43,
+      "hub_license_declaration": "cc-by-nc-sa-4.0",
+      "gated": "manual",
+      "tags": [
+        "task_categories:robotics",
+        "language:en",
+        "license:cc-by-nc-sa-4.0",
+        "size_categories:100K<n<1M",
+        "arxiv:2608.29601",
+        "region:us",
+        "robotics",
+        "robot-manipulation",
+        "imitation-learning",
+        "embodied-ai",
+        "lerobot",
+        "real-world",
+        "dual-arm",
+        "tactile-sensing"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/NeoteAIEmbodied/OpenNeoData",
+      "hub_api_url": "https://huggingface.co/api/datasets/NeoteAIEmbodied/OpenNeoData/revision/cd440d2b9bba9fed7bf30c4040c22ee14ca52aa0",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 22,
+      "repo_id": "LightwheelAI/EgoDemo",
+      "publisher": "LightwheelAI",
+      "revision": "407b960db2fe1c91b75854848d49c5cf920f68b9",
+      "created_at": "2026-08-07T10:09:20.000Z",
+      "modified_at": "2026-10-10T01:18:07.000Z",
+      "downloads_30d": 21217,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 120,
+      "hub_license_declaration": "other",
+      "gated": "auto",
+      "tags": [
+        "task_categories:video-classification",
+        "language:en",
+        "license:other",
+        "size_categories:1K<n<10K",
+        "modality:video",
+        "region:us",
+        "video",
+        "egocentric-video",
+        "embodied-ai",
+        "human-demonstration",
+        "public-demo",
+        "provenance",
+        "human-pose",
+        "hand-pose",
+        "body-pose",
+        "wrist-camera",
+        "multimodal",
+        "lerobot",
+        "mcap",
+        "raw-video",
+        "robotics"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/LightwheelAI/EgoDemo",
+      "hub_api_url": "https://huggingface.co/api/datasets/LightwheelAI/EgoDemo/revision/407b960db2fe1c91b75854848d49c5cf920f68b9",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 23,
+      "repo_id": "lerobot/abc_130k_v3_smoke",
+      "publisher": "lerobot",
+      "revision": "b342a0ff262195d49bae3eece6e3f40c6e1dbe15",
+      "created_at": "2026-06-24T12:58:32.000Z",
+      "modified_at": "2026-06-24T12:59:03.000Z",
+      "downloads_30d": 20487,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "apache-2.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:apache-2.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "modality:timeseries",
+        "modality:video",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "LeRobot",
+        "lerobot",
+        "abc-130k",
+        "bimanual",
+        "yam"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 6414,
+          "type": "file",
+          "oid": "ea5e7901f60ee9515b6dad2ce78776b52ec6dc00"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "size_bytes": 41113004,
+          "type": "file",
+          "oid": "4edc484da70c07782d1897e8a16914ab7efe518c"
+        },
+        {
+          "path": "meta/episodes/chunk-000/file-000.parquet",
+          "size_bytes": 333233,
+          "type": "file",
+          "oid": "912a1cdfcd288fe89883908d39c80a71264651f6"
+        },
+        {
+          "path": "meta/info.json",
+          "size_bytes": 5495,
+          "type": "file",
+          "oid": "b68e59fdcea589eba83bb1ce2d6fff8be5ed9f05"
+        },
+        {
+          "path": "meta/stats.json",
+          "size_bytes": 20873,
+          "type": "file",
+          "oid": "f3c1518aa1e06a6c0217a682861b15d66184e3e6"
+        },
+        {
+          "path": "meta/tasks.parquet",
+          "size_bytes": 2055,
+          "type": "file",
+          "oid": "94e9af4efa81e2d2111bf6251b6b9fd48e8ca9b1"
+        },
+        {
+          "path": "videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+          "size_bytes": 158573344,
+          "type": "file",
+          "oid": "5ad01816fed00cb22ae953ac44c91b00d25184dd"
+        },
+        {
+          "path": "videos/observation.images.left_wrist/chunk-000/file-001.mp4",
+          "size_bytes": 181176598,
+          "type": "file",
+          "oid": "e176dbd3c0faa25883e7f9041f96bb40b1247e4a"
+        },
+        {
+          "path": "videos/observation.images.left_wrist/chunk-000/file-002.mp4",
+          "size_bytes": 175597078,
+          "type": "file",
+          "oid": "a734016f1d18756aef2ba3785fe6ac91f111a0ca"
+        },
+        {
+          "path": "videos/observation.images.left_wrist/chunk-000/file-003.mp4",
+          "size_bytes": 142301970,
+          "type": "file",
+          "oid": "f6bce016362ad29115bd11ebd3990a3892bf88ae"
+        },
+        {
+          "path": "videos/observation.images.left_wrist/chunk-000/file-004.mp4",
+          "size_bytes": 182961796,
+          "type": "file",
+          "oid": "fd3e9033eeda8e379ffa2fe4811f9231c81f30e8"
+        },
+        {
+          "path": "videos/observation.images.left_wrist/chunk-000/file-005.mp4",
+          "size_bytes": 130366860,
+          "type": "file",
+          "oid": "ba7675fe586c41705c1fd8ee79b3d5fc4bc96562"
+        },
+        {
+          "path": "videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+          "size_bytes": 165401825,
+          "type": "file",
+          "oid": "5ea334878fa31bdb316089786d075f0a3916d051"
+        },
+        {
+          "path": "videos/observation.images.right_wrist/chunk-000/file-001.mp4",
+          "size_bytes": 185344588,
+          "type": "file",
+          "oid": "e7b61b4cd03f81de0fb831b7b269f8beb4046c97"
+        },
+        {
+          "path": "videos/observation.images.right_wrist/chunk-000/file-002.mp4",
+          "size_bytes": 178095865,
+          "type": "file",
+          "oid": "b2e320189ed4d037741ccf3c483eb314afcbb4e8"
+        },
+        {
+          "path": "videos/observation.images.right_wrist/chunk-000/file-003.mp4",
+          "size_bytes": 146850114,
+          "type": "file",
+          "oid": "3d54be8f9a0954789b5099d137852ee67d5f0d91"
+        },
+        {
+          "path": "videos/observation.images.right_wrist/chunk-000/file-004.mp4",
+          "size_bytes": 192203052,
+          "type": "file",
+          "oid": "f7b8a66db2ebd7b506c1348a7d61655fab3e6a76"
+        },
+        {
+          "path": "videos/observation.images.right_wrist/chunk-000/file-005.mp4",
+          "size_bytes": 131713095,
+          "type": "file",
+          "oid": "cba6b60a8a550448cf0a7d4ffc5a9d2be6feb82d"
+        },
+        {
+          "path": "videos/observation.images.top/chunk-000/file-000.mp4",
+          "size_bytes": 160555796,
+          "type": "file",
+          "oid": "ca33cf1da4913b9c05380243dbcac667e84ea4bb"
+        },
+        {
+          "path": "videos/observation.images.top/chunk-000/file-001.mp4",
+          "size_bytes": 182617751,
+          "type": "file",
+          "oid": "0fd81d25401d24857b0d82895aaaa1e6b493a6c6"
+        },
+        {
+          "path": "videos/observation.images.top/chunk-000/file-002.mp4",
+          "size_bytes": 178465748,
+          "type": "file",
+          "oid": "fc869e6348e92c91274fca559a076bf883ab8dc6"
+        },
+        {
+          "path": "videos/observation.images.top/chunk-000/file-003.mp4",
+          "size_bytes": 151487299,
+          "type": "file",
+          "oid": "059c77fc4c304bb84d0be8e5567aa058cfac795f"
+        },
+        {
+          "path": "videos/observation.images.top/chunk-000/file-004.mp4",
+          "size_bytes": 171497502,
+          "type": "file",
+          "oid": "5da2b320d1df50245962171cea513205b03df535"
+        },
+        {
+          "path": "videos/observation.images.top/chunk-000/file-005.mp4",
+          "size_bytes": 111699552,
+          "type": "file",
+          "oid": "de526451f2a25c3c33b1c050d24a78c58227f390"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/lerobot/abc_130k_v3_smoke",
+      "hub_api_url": "https://huggingface.co/api/datasets/lerobot/abc_130k_v3_smoke/revision/b342a0ff262195d49bae3eece6e3f40c6e1dbe15",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 24,
+      "repo_id": "ZibinDong/droid_3d",
+      "publisher": "ZibinDong",
+      "revision": "825e783a477bce939ee3eb4599d129091e779843",
+      "created_at": "2026-06-18T13:55:31.000Z",
+      "modified_at": "2026-06-22T13:51:13.000Z",
+      "downloads_30d": 16714,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 2,
+      "hub_license_declaration": "mit",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "task_categories:video-classification",
+        "task_ids:grasping",
+        "task_ids:task-planning",
+        "language:en",
+        "license:mit",
+        "size_categories:100K<n<1M",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2505.10105",
+        "region:us",
+        "robotics",
+        "lerobot",
+        "robot-manipulation",
+        "rgb",
+        "depth",
+        "point-cloud",
+        "language"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/ZibinDong/droid_3d",
+      "hub_api_url": "https://huggingface.co/api/datasets/ZibinDong/droid_3d/revision/825e783a477bce939ee3eb4599d129091e779843",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 25,
+      "repo_id": "hzxie/DOM",
+      "publisher": "hzxie",
+      "revision": "72b2414944e4cb549d7da694e551ce29442c8ca7",
+      "created_at": "2026-04-27T05:09:32.000Z",
+      "modified_at": "2026-11-22T00:32:09.000Z",
+      "downloads_30d": 15970,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 14,
+      "hub_license_declaration": "other",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:other",
+        "size_categories:100K<n<1M",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2601.22153",
+        "region:us",
+        "lerobot",
+        "franka",
+        "dynamic",
+        "visual-language-action",
+        "vla"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/hzxie/DOM",
+      "hub_api_url": "https://huggingface.co/api/datasets/hzxie/DOM/revision/72b2414944e4cb549d7da694e551ce29442c8ca7",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 26,
+      "repo_id": "x-square-robot/X2Real-Dataset",
+      "publisher": "x-square-robot",
+      "revision": "5a741385f9f196073cfe163b0f25033025e383a6",
+      "created_at": "2026-09-21T08:38:41.000Z",
+      "modified_at": "2026-10-13T15:14:21.000Z",
+      "downloads_30d": 15120,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 1,
+      "hub_license_declaration": "apache-2.0",
+      "gated": false,
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2609.27449",
+        "region:us",
+        "robotics",
+        "lerobot",
+        "imitation-learning",
+        "simulation",
+        "mobile-manipulation",
+        "manipulation",
+        "x2real"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/x-square-robot/X2Real-Dataset",
+      "hub_api_url": "https://huggingface.co/api/datasets/x-square-robot/X2Real-Dataset/revision/5a741385f9f196073cfe163b0f25033025e383a6",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 27,
+      "repo_id": "airoa-org/yubi-corl2026-umi-arena-02-2k1",
+      "publisher": "airoa-org",
+      "revision": "114239f61aa4afcb85fb6bc0705d2fafc64dd4a4",
+      "created_at": "2026-10-17T15:00:14.000Z",
+      "modified_at": "2026-12-09T03:31:37.000Z",
+      "downloads_30d": 12408,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "other",
+      "gated": "manual",
+      "tags": [
+        "language:en",
+        "license:other",
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2611.03815",
+        "region:us",
+        "robotics",
+        "bimanual-manipulation",
+        "imitation-learning",
+        "teleoperation",
+        "lerobot",
+        "airoa"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        },
+        {
+          "path": "LICENSE.en.md",
+          "size_bytes": 21771,
+          "type": "file",
+          "oid": "988eda67dcd25139711c921f684a79a2abc02280"
+        },
+        {
+          "path": "LICENSE.ja.md",
+          "size_bytes": 23081,
+          "type": "file",
+          "oid": "5075ceb90979dadc1bb6fdf2d3fa4c0fb346ae22"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 27160,
+          "type": "file",
+          "oid": "f1bb91aaec740156394df512e2fb120fbc251243"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "size_bytes": 113698482,
+          "type": "file",
+          "oid": "a767bbfef25938424ea3ba20bd72cfec3eb3d796"
+        },
+        {
+          "path": "data/chunk-000/file-001.parquet",
+          "size_bytes": 112215115,
+          "type": "file",
+          "oid": "a4cfe0d57bc9bf89789f0860e6d2ef360451b3b6"
+        },
+        {
+          "path": "data/chunk-000/file-002.parquet",
+          "size_bytes": 111993149,
+          "type": "file",
+          "oid": "9bfbf836d73ed8a335021114ef8e4d4006bf09a4"
+        },
+        {
+          "path": "data/chunk-000/file-003.parquet",
+          "size_bytes": 112216862,
+          "type": "file",
+          "oid": "8cc9fb94b43c34cb6283ebf89a8cdf940388455c"
+        },
+        {
+          "path": "data/chunk-000/file-004.parquet",
+          "size_bytes": 111109720,
+          "type": "file",
+          "oid": "70f2bc0aaad296ac430ff286c02117856d5b486b"
+        },
+        {
+          "path": "data/chunk-000/file-005.parquet",
+          "size_bytes": 114614958,
+          "type": "file",
+          "oid": "ec121c8c6db241415b81310fa6f137e444c3a096"
+        },
+        {
+          "path": "data/chunk-000/file-006.parquet",
+          "size_bytes": 116240439,
+          "type": "file",
+          "oid": "760a63ec7338f05ed6992853828f9c9841364831"
+        },
+        {
+          "path": "data/chunk-000/file-007.parquet",
+          "size_bytes": 117588924,
+          "type": "file",
+          "oid": "110fafcacc3f1afaa46b1562a2b8d958a5d1c585"
+        },
+        {
+          "path": "data/chunk-000/file-008.parquet",
+          "size_bytes": 114042180,
+          "type": "file",
+          "oid": "da2d7f29ddab9f27924fac568183add31a8b02bf"
+        },
+        {
+          "path": "data/chunk-000/file-009.parquet",
+          "size_bytes": 114317870,
+          "type": "file",
+          "oid": "ecd4df81aa717d34fb39d7edc603cdd37b8e6d72"
+        },
+        {
+          "path": "data/chunk-000/file-010.parquet",
+          "size_bytes": 110809060,
+          "type": "file",
+          "oid": "bcc3ccabe6773bc17ea01c4c4c48981799eb7a2b"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-02-2k1",
+      "hub_api_url": "https://huggingface.co/api/datasets/airoa-org/yubi-corl2026-umi-arena-02-2k1/revision/114239f61aa4afcb85fb6bc0705d2fafc64dd4a4",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 28,
+      "repo_id": "afhwoinavsnvo/RoboTwin-Clean-TCP-PoseState-XYZW",
+      "publisher": "afhwoinavsnvo",
+      "revision": "26ffc0a00511d9bb49ada67487feba0594e60f10",
+      "created_at": "2026-11-13T05:00:15.000Z",
+      "modified_at": "2026-11-13T05:05:57.000Z",
+      "downloads_30d": 11941,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": null,
+      "gated": "auto",
+      "tags": [
+        "language:en",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:timeseries",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "robotwin",
+        "lerobot",
+        "tcp",
+        "pose-state",
+        "xyzw"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/afhwoinavsnvo/RoboTwin-Clean-TCP-PoseState-XYZW",
+      "hub_api_url": "https://huggingface.co/api/datasets/afhwoinavsnvo/RoboTwin-Clean-TCP-PoseState-XYZW/revision/26ffc0a00511d9bb49ada67487feba0594e60f10",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 29,
+      "repo_id": "Robbyant-Research/BiDex-100",
+      "publisher": "Robbyant-Research",
+      "revision": "ca846b94d51302387cc6a32e124b1e38834d1974",
+      "created_at": "2026-10-15T06:31:03.000Z",
+      "modified_at": "2026-10-28T06:41:51.000Z",
+      "downloads_30d": 11883,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 2,
+      "hub_license_declaration": "other",
+      "gated": false,
+      "tags": [
+        "language:en",
+        "license:other",
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2610.25459",
+        "region:us",
+        "robotics",
+        "robot-learning",
+        "imitation-learning",
+        "simulation",
+        "bimanual-manipulation",
+        "dexterous-manipulation",
+        "lerobot"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/Robbyant-Research/BiDex-100",
+      "hub_api_url": "https://huggingface.co/api/datasets/Robbyant-Research/BiDex-100/revision/ca846b94d51302387cc6a32e124b1e38834d1974",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 30,
+      "repo_id": "HuggingFaceVLA/community_dataset_v1",
+      "publisher": "HuggingFaceVLA",
+      "revision": "9aec91fdb060ef116fb200abb17e3c0994147c80",
+      "created_at": "2025-08-11T10:55:28.000Z",
+      "modified_at": "2025-11-13T12:11:58.000Z",
+      "downloads_30d": 11865,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 9,
+      "hub_license_declaration": "apache-2.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "arxiv:2506.01844",
+        "region:us",
+        "robotics",
+        "smolvla",
+        "community",
+        "vlab",
+        "so100",
+        "manipulation",
+        "lerobot",
+        "vision-language-action",
+        "embodied-ai"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/HuggingFaceVLA/community_dataset_v1",
+      "hub_api_url": "https://huggingface.co/api/datasets/HuggingFaceVLA/community_dataset_v1/revision/9aec91fdb060ef116fb200abb17e3c0994147c80",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 31,
+      "repo_id": "VLABench/vlabench_primitive_pretrain_lerobot",
+      "publisher": "VLABench",
+      "revision": "aaa042a8ffb56c931ad738bd220c0c944d8479e7",
+      "created_at": "2026-06-16T10:04:36.000Z",
+      "modified_at": "2026-07-07T07:10:26.000Z",
+      "downloads_30d": 11375,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "mit",
+      "gated": false,
+      "tags": [
+        "license:mit",
+        "arxiv:2412.18194",
+        "arxiv:2606.08520",
+        "region:us",
+        "robotics",
+        "imitation-learning",
+        "lerobot",
+        "vlabench",
+        "language-conditioned-manipulation"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 4143,
+          "type": "file",
+          "oid": "98d1f1cfd2758ac931bea97bacb46703e6aeab23"
+        },
+        {
+          "path": "data/chunk-000/episode_000000.parquet",
+          "size_bytes": 45390259,
+          "type": "file",
+          "oid": "113af692e1314c250290ad0bd74fb65aaec92436"
+        },
+        {
+          "path": "data/chunk-000/episode_000001.parquet",
+          "size_bytes": 39234900,
+          "type": "file",
+          "oid": "c7d1900a985c94490c4c7f552ee0121c7009196b"
+        },
+        {
+          "path": "data/chunk-000/episode_000002.parquet",
+          "size_bytes": 74111283,
+          "type": "file",
+          "oid": "0142de33e445e33e8fef34ef2f1fa7200465eb29"
+        },
+        {
+          "path": "data/chunk-000/episode_000003.parquet",
+          "size_bytes": 37183660,
+          "type": "file",
+          "oid": "38bf3490b1dc25b223742c7e7f65443f6ab9d6fe"
+        },
+        {
+          "path": "data/chunk-000/episode_000004.parquet",
+          "size_bytes": 79122622,
+          "type": "file",
+          "oid": "021a73eb792d0752513f40fc4724a7409c4f0bc4"
+        },
+        {
+          "path": "data/chunk-000/episode_000005.parquet",
+          "size_bytes": 90354230,
+          "type": "file",
+          "oid": "8054ab0e1087b36c44a557c6d9dabb7d509d4b11"
+        },
+        {
+          "path": "data/chunk-000/episode_000006.parquet",
+          "size_bytes": 89873142,
+          "type": "file",
+          "oid": "848b3d3cac94abb69f771aebf3956bc92739cada"
+        },
+        {
+          "path": "data/chunk-000/episode_000007.parquet",
+          "size_bytes": 45078527,
+          "type": "file",
+          "oid": "23eec75e1cd8c9662c1f2854cfee4e2224b36ecd"
+        },
+        {
+          "path": "data/chunk-000/episode_000008.parquet",
+          "size_bytes": 26265943,
+          "type": "file",
+          "oid": "83541cf2d08058464782aafb30a95a11e9995c59"
+        },
+        {
+          "path": "data/chunk-000/episode_000009.parquet",
+          "size_bytes": 92548054,
+          "type": "file",
+          "oid": "fcc17b98bcbc87ccc8f0e23db26452782da67f81"
+        },
+        {
+          "path": "data/chunk-000/episode_000010.parquet",
+          "size_bytes": 46539370,
+          "type": "file",
+          "oid": "78ce67b332cc0393e41d01c645ad421325c7fd7c"
+        },
+        {
+          "path": "data/chunk-000/episode_000011.parquet",
+          "size_bytes": 110758300,
+          "type": "file",
+          "oid": "0a71b59f8bcafc19cb84d4e8e97a5eceec7dde62"
+        },
+        {
+          "path": "data/chunk-000/episode_000012.parquet",
+          "size_bytes": 48909990,
+          "type": "file",
+          "oid": "141e9124f5b118b368bdef39a099462329531b82"
+        },
+        {
+          "path": "data/chunk-000/episode_000013.parquet",
+          "size_bytes": 45995579,
+          "type": "file",
+          "oid": "3a61866f65f884301c8697a8a895cb84ec2fb7b9"
+        },
+        {
+          "path": "data/chunk-000/episode_000014.parquet",
+          "size_bytes": 45839648,
+          "type": "file",
+          "oid": "10b6505feff3684fbf735f2fd85342add3ee7d10"
+        },
+        {
+          "path": "data/chunk-000/episode_000015.parquet",
+          "size_bytes": 38893217,
+          "type": "file",
+          "oid": "d16c045e1c712542df06f2fc8f6a1c12439b4df9"
+        },
+        {
+          "path": "data/chunk-000/episode_000016.parquet",
+          "size_bytes": 69595536,
+          "type": "file",
+          "oid": "acd343f08c95f64aea27fa4d28a326db11b3899d"
+        },
+        {
+          "path": "data/chunk-000/episode_000017.parquet",
+          "size_bytes": 31307476,
+          "type": "file",
+          "oid": "fd6f6d899743a67c565f8b98c58281ada734f5f7"
+        },
+        {
+          "path": "data/chunk-000/episode_000018.parquet",
+          "size_bytes": 47846120,
+          "type": "file",
+          "oid": "79b63bbd701a7424212d7a97138d3cd327f945a6"
+        },
+        {
+          "path": "data/chunk-000/episode_000019.parquet",
+          "size_bytes": 43013607,
+          "type": "file",
+          "oid": "bdf6ed175a471c2f4322b2b3cdac70a36bc69866"
+        },
+        {
+          "path": "data/chunk-000/episode_000020.parquet",
+          "size_bytes": 38499826,
+          "type": "file",
+          "oid": "9b318bee6e253470f5734e8e96a1fd454f527ffe"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/VLABench/vlabench_primitive_pretrain_lerobot",
+      "hub_api_url": "https://huggingface.co/api/datasets/VLABench/vlabench_primitive_pretrain_lerobot/revision/aaa042a8ffb56c931ad738bd220c0c944d8479e7",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 32,
+      "repo_id": "airoa-org/yubi-corl2026-umi-arena-03-2k0",
+      "publisher": "airoa-org",
+      "revision": "19a8101b356747108fa62974842b244da668ef8e",
+      "created_at": "2026-10-17T15:00:18.000Z",
+      "modified_at": "2026-12-09T03:32:10.000Z",
+      "downloads_30d": 11189,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "other",
+      "gated": "manual",
+      "tags": [
+        "language:en",
+        "license:other",
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2611.03815",
+        "region:us",
+        "robotics",
+        "bimanual-manipulation",
+        "imitation-learning",
+        "teleoperation",
+        "lerobot",
+        "airoa"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        },
+        {
+          "path": "LICENSE.en.md",
+          "size_bytes": 21771,
+          "type": "file",
+          "oid": "988eda67dcd25139711c921f684a79a2abc02280"
+        },
+        {
+          "path": "LICENSE.ja.md",
+          "size_bytes": 23081,
+          "type": "file",
+          "oid": "5075ceb90979dadc1bb6fdf2d3fa4c0fb346ae22"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 27158,
+          "type": "file",
+          "oid": "58799f3897b830a44b34edf2c9c9b96b858b6f5b"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "size_bytes": 116065004,
+          "type": "file",
+          "oid": "9489713e7d1cc3174d90018892ac339ddbb85e39"
+        },
+        {
+          "path": "data/chunk-000/file-001.parquet",
+          "size_bytes": 114127383,
+          "type": "file",
+          "oid": "188c80a18a49ea023faeba524e294030b576ad56"
+        },
+        {
+          "path": "data/chunk-000/file-002.parquet",
+          "size_bytes": 114953586,
+          "type": "file",
+          "oid": "0cec5bb96babd11e9563cc19ef9583212f33baf1"
+        },
+        {
+          "path": "data/chunk-000/file-003.parquet",
+          "size_bytes": 112942044,
+          "type": "file",
+          "oid": "c2421c9c7f84dbff0d6eee992feb938d7d8e59a5"
+        },
+        {
+          "path": "data/chunk-000/file-004.parquet",
+          "size_bytes": 115000230,
+          "type": "file",
+          "oid": "df3037ac33e8b4dad518b3ccc8d05c07b2c20447"
+        },
+        {
+          "path": "data/chunk-000/file-005.parquet",
+          "size_bytes": 115266483,
+          "type": "file",
+          "oid": "307c6019100547356ae23b39cbeb116e57ef5027"
+        },
+        {
+          "path": "data/chunk-000/file-006.parquet",
+          "size_bytes": 112509445,
+          "type": "file",
+          "oid": "c7fb00f8d94697214fa1f1a79e6f2455274652be"
+        },
+        {
+          "path": "data/chunk-000/file-007.parquet",
+          "size_bytes": 110086550,
+          "type": "file",
+          "oid": "923e1f6039a158ea01e1fdec378e56ed0f330d5b"
+        },
+        {
+          "path": "data/chunk-000/file-008.parquet",
+          "size_bytes": 110188940,
+          "type": "file",
+          "oid": "9043e2fe42d2880a645a0f06351a04580250545e"
+        },
+        {
+          "path": "data/chunk-000/file-009.parquet",
+          "size_bytes": 112648156,
+          "type": "file",
+          "oid": "e4e57d36b45119754013e95577a2b854a3f2b1b9"
+        },
+        {
+          "path": "data/chunk-000/file-010.parquet",
+          "size_bytes": 111515808,
+          "type": "file",
+          "oid": "dd0270baa6af4192968638ed85bb088313ece8e9"
+        },
+        {
+          "path": "data/chunk-000/file-011.parquet",
+          "size_bytes": 111033416,
+          "type": "file",
+          "oid": "4ef5e7ac3a0e9ae86ca9c3a0d1e93fb8c6dc9140"
+        },
+        {
+          "path": "data/chunk-000/file-012.parquet",
+          "size_bytes": 110670523,
+          "type": "file",
+          "oid": "0ebb80c9066c32c312416e87ae0c7f6085f93edd"
+        },
+        {
+          "path": "data/chunk-000/file-013.parquet",
+          "size_bytes": 109558048,
+          "type": "file",
+          "oid": "583489e8ee2e7e50d1a88d7fd0005af143ccb249"
+        },
+        {
+          "path": "data/chunk-000/file-014.parquet",
+          "size_bytes": 111513245,
+          "type": "file",
+          "oid": "67bbb40790502864b7bed407c311a35f8f0e967b"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-03-2k0",
+      "hub_api_url": "https://huggingface.co/api/datasets/airoa-org/yubi-corl2026-umi-arena-03-2k0/revision/19a8101b356747108fa62974842b244da668ef8e",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 33,
+      "repo_id": "GensPI/Motubrain-Astribot-S1",
+      "publisher": "GensPI",
+      "revision": "b3156ad873de3af96a2f6b54cabbbcf4ad6d4792",
+      "created_at": "2026-11-25T10:11:47.000Z",
+      "modified_at": "2026-12-04T12:23:40.000Z",
+      "downloads_30d": 10996,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 3,
+      "hub_license_declaration": "cc-by-nc-sa-4.0",
+      "gated": false,
+      "tags": [
+        "language:en",
+        "license:cc-by-nc-sa-4.0",
+        "size_categories:1K<n<10K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "embodied-ai",
+        "imitation-learning",
+        "robot-manipulation",
+        "astribot-s1",
+        "mbdf",
+        "lerobot",
+        "video"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/GensPI/Motubrain-Astribot-S1",
+      "hub_api_url": "https://huggingface.co/api/datasets/GensPI/Motubrain-Astribot-S1/revision/b3156ad873de3af96a2f6b54cabbbcf4ad6d4792",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 34,
+      "repo_id": "IliaLarchenko/behavior_224_rgb",
+      "publisher": "IliaLarchenko",
+      "revision": "3eae73d6cf2e9d513a8b835b72c934ab459e66fe",
+      "created_at": "2025-10-08T14:34:32.000Z",
+      "modified_at": "2025-12-09T11:55:10.000Z",
+      "downloads_30d": 10930,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 2,
+      "hub_license_declaration": "mit",
+      "gated": false,
+      "tags": [
+        "license:mit",
+        "modality:video",
+        "arxiv:2512.06951",
+        "arxiv:2403.09227",
+        "region:us",
+        "lerobot",
+        "v2.1"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/IliaLarchenko/behavior_224_rgb",
+      "hub_api_url": "https://huggingface.co/api/datasets/IliaLarchenko/behavior_224_rgb/revision/3eae73d6cf2e9d513a8b835b72c934ab459e66fe",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 35,
+      "repo_id": "BodenAI/RW-RL-HIL-Dataset",
+      "publisher": "BodenAI",
+      "revision": "9290f5a96dc91ea58256e81d9ce2dd9621890b51",
+      "created_at": "2026-09-17T05:52:50.000Z",
+      "modified_at": "2026-09-17T10:14:16.000Z",
+      "downloads_30d": 10787,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 3,
+      "hub_license_declaration": "cc-by-4.0",
+      "gated": false,
+      "tags": [
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "reinforcement-learning",
+        "real-world-robotics",
+        "embodied-ai",
+        "human-intervention",
+        "multimodal",
+        "lerobot"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/BodenAI/RW-RL-HIL-Dataset",
+      "hub_api_url": "https://huggingface.co/api/datasets/BodenAI/RW-RL-HIL-Dataset/revision/9290f5a96dc91ea58256e81d9ce2dd9621890b51",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 36,
+      "repo_id": "GammaRobotics/LocoManiLab",
+      "publisher": "GammaRobotics",
+      "revision": "c046046d93583255fdd4643cb094f76434e4ae2f",
+      "created_at": "2026-10-30T02:58:16.000Z",
+      "modified_at": "2026-11-12T12:51:06.000Z",
+      "downloads_30d": 10742,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 1,
+      "hub_license_declaration": "mit",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:mit",
+        "region:us",
+        "robotics",
+        "humanoid",
+        "loco-manipulation",
+        "lerobot",
+        "mujoco",
+        "unitree-g1"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/GammaRobotics/LocoManiLab",
+      "hub_api_url": "https://huggingface.co/api/datasets/GammaRobotics/LocoManiLab/revision/c046046d93583255fdd4643cb094f76434e4ae2f",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 37,
+      "repo_id": "OpenMOSS-Team/robodojo-lerobot-v3.0",
+      "publisher": "OpenMOSS-Team",
+      "revision": "9724a6f5f2dca85b3c0116f376475e8073bdf329",
+      "created_at": "2026-09-21T12:28:32.000Z",
+      "modified_at": "2026-09-22T04:06:08.000Z",
+      "downloads_30d": 9712,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 2,
+      "hub_license_declaration": "other",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "language:en",
+        "license:other",
+        "size_categories:n<1K",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2607.04434",
+        "region:us",
+        "robotics",
+        "imitation-learning",
+        "lerobot",
+        "robodojo",
+        "bimanual-manipulation"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 3578,
+          "type": "file",
+          "oid": "a9c76a32dcbe9e0cb31803889d1d86a807e683e2"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "size_bytes": 70016717,
+          "type": "file",
+          "oid": "c542ba8ee859940f0e590fc87d3eff2928eed3da"
+        },
+        {
+          "path": "data/chunk-000/file-001.parquet",
+          "size_bytes": 68033277,
+          "type": "file",
+          "oid": "187e47e84727d8f92fbf210f9c29b35fd1166667"
+        },
+        {
+          "path": "data/chunk-000/file-002.parquet",
+          "size_bytes": 42220093,
+          "type": "file",
+          "oid": "acf2f0c1dc6ccb18c546204dba132d513543b88d"
+        },
+        {
+          "path": "dataset_stats.json",
+          "size_bytes": 91131,
+          "type": "file",
+          "oid": "6fafc828223f14c5bef94756fb51ca8c7d8598b8"
+        },
+        {
+          "path": "meta/episodes/chunk-000/file-000.parquet",
+          "size_bytes": 20720607,
+          "type": "file",
+          "oid": "077ea107fc326563e05bfea63089b290f50a4d60"
+        },
+        {
+          "path": "meta/info.json",
+          "size_bytes": 4576,
+          "type": "file",
+          "oid": "ce4f799ccd772b30a52a5291abe8fabfeaa1c126"
+        },
+        {
+          "path": "meta/stats.json",
+          "size_bytes": 20933,
+          "type": "file",
+          "oid": "d3a5dd06c3fa5d4632e6ae26827f349e17826375"
+        },
+        {
+          "path": "meta/tasks.parquet",
+          "size_bytes": 4441,
+          "type": "file",
+          "oid": "d8b23872d3d755b59d8de408a6c8b6bce94929e6"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+          "size_bytes": 204187826,
+          "type": "file",
+          "oid": "ee287f3cdfbb8d1de598c319470b9ca7e61ddd75"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-001.mp4",
+          "size_bytes": 209643637,
+          "type": "file",
+          "oid": "c895d7d6713639a0b5bfa1a1b06366bc476fae92"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-002.mp4",
+          "size_bytes": 201954609,
+          "type": "file",
+          "oid": "7c57b5aa93e694a50800e9069fe90cc1649b05a6"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-003.mp4",
+          "size_bytes": 199159658,
+          "type": "file",
+          "oid": "b572a91403f6368a55a02e7dc1c5992b3fc91b99"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-004.mp4",
+          "size_bytes": 207563739,
+          "type": "file",
+          "oid": "53f88df9bf26bf3836808d9c88c247fddb79ea24"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-005.mp4",
+          "size_bytes": 198234246,
+          "type": "file",
+          "oid": "c3de77c174d1376d7ea42226423380946098cbdd"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-006.mp4",
+          "size_bytes": 194490902,
+          "type": "file",
+          "oid": "89aa98351729de1f64b5f10247eb774770c3c685"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-007.mp4",
+          "size_bytes": 195843110,
+          "type": "file",
+          "oid": "487003b60c6bff465d50dd2cca335647035c1f45"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-008.mp4",
+          "size_bytes": 204317572,
+          "type": "file",
+          "oid": "c1346e0ab52e85c478acda86cb90c19ec6ef8a9a"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-009.mp4",
+          "size_bytes": 203666419,
+          "type": "file",
+          "oid": "f79a77ad0be11a36f7ef2222c1044d734cedcda5"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-010.mp4",
+          "size_bytes": 204214522,
+          "type": "file",
+          "oid": "f5b0c073cf4ad878cd96a34d105e783b6844b162"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-011.mp4",
+          "size_bytes": 203617102,
+          "type": "file",
+          "oid": "7d0453704527a6927f3c0afa4ab9c085513515b6"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-012.mp4",
+          "size_bytes": 205189756,
+          "type": "file",
+          "oid": "b674156afc70067620ffdfa78e6fd9653bb6207c"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-013.mp4",
+          "size_bytes": 204442860,
+          "type": "file",
+          "oid": "940b624208cb35d49dcac331d89c2b68250f1fd8"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-014.mp4",
+          "size_bytes": 203952794,
+          "type": "file",
+          "oid": "f61a83e13824d2b935a3a60793c5584252d5fe74"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-015.mp4",
+          "size_bytes": 204609241,
+          "type": "file",
+          "oid": "266f97af645ac347a8776f0592c6e1bd68b9ab41"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-016.mp4",
+          "size_bytes": 189070723,
+          "type": "file",
+          "oid": "3b80aafeab233355e66727be8cc5edb41da8e065"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-017.mp4",
+          "size_bytes": 208497036,
+          "type": "file",
+          "oid": "b3276b822c11b944d4ac6fe053b0976d03fe62e6"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-018.mp4",
+          "size_bytes": 197903002,
+          "type": "file",
+          "oid": "457ee48099c60cc6dae9c050fd67471e8d96c2ad"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-019.mp4",
+          "size_bytes": 208536017,
+          "type": "file",
+          "oid": "ba75625613ae23fb5d55f282970388975f18dcab"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-020.mp4",
+          "size_bytes": 200301778,
+          "type": "file",
+          "oid": "5aac6ce6e781b610f74f38a26e8ec2ecdf84fe1f"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-021.mp4",
+          "size_bytes": 205553563,
+          "type": "file",
+          "oid": "53c9f187695455ae71239e225f26dd0f68fdeb7b"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-022.mp4",
+          "size_bytes": 204799442,
+          "type": "file",
+          "oid": "296af642458a9b8b092c423a5a3d60e9fd849ef9"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-023.mp4",
+          "size_bytes": 194299921,
+          "type": "file",
+          "oid": "18969d5a443a231f005f13313ca6dc449f8a0be3"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-024.mp4",
+          "size_bytes": 195020828,
+          "type": "file",
+          "oid": "c9dd233345436dad922a2e97b873269899e15ed5"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-025.mp4",
+          "size_bytes": 191414606,
+          "type": "file",
+          "oid": "3eed413670e31289eaa8e8172ac20e235527c98c"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-026.mp4",
+          "size_bytes": 197217917,
+          "type": "file",
+          "oid": "b3f5910909e5accc6ff1a23a1276b5ff3e5f5dde"
+        },
+        {
+          "path": "videos/observation.images.cam_high/chunk-000/file-027.mp4",
+          "size_bytes": 209614193,
+          "type": "file",
+          "oid": "4e8cf55e7e9bf86d7603a1253ad852bbbf209dfe"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/OpenMOSS-Team/robodojo-lerobot-v3.0",
+      "hub_api_url": "https://huggingface.co/api/datasets/OpenMOSS-Team/robodojo-lerobot-v3.0/revision/9724a6f5f2dca85b3c0116f376475e8073bdf329",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 38,
+      "repo_id": "jhaworth/SutureBot2",
+      "publisher": "jhaworth",
+      "revision": "ad1d4a9bb7249ceb0309935bdd915e5b4ed122cf",
+      "created_at": "2026-06-04T02:24:50.000Z",
+      "modified_at": "2026-06-08T18:00:09.000Z",
+      "downloads_30d": 9633,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "cc-by-4.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "modality:image",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "surgical-robotics",
+        "imitation-learning",
+        "reinforcement-learning",
+        "lerobot",
+        "da-vinci",
+        "wound-closure",
+        "suturing",
+        "ex-vivo"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/jhaworth/SutureBot2",
+      "hub_api_url": "https://huggingface.co/api/datasets/jhaworth/SutureBot2/revision/ad1d4a9bb7249ceb0309935bdd915e5b4ed122cf",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 39,
+      "repo_id": "ZY-Galaxy/hf_rssr_fr3_data",
+      "publisher": "ZY-Galaxy",
+      "revision": "c7f06352c03d1d5f30fe7eebca8548f9dfab3735",
+      "created_at": "2026-11-08T16:04:50.000Z",
+      "modified_at": "2026-11-08T16:18:50.000Z",
+      "downloads_30d": 9453,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "other",
+      "gated": "manual",
+      "tags": [
+        "task_categories:robotics",
+        "license:other",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:tabular",
+        "modality:timeseries",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "lerobot",
+        "franka",
+        "fr3",
+        "bimanual",
+        "robotiq",
+        "simulation"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        },
+        {
+          "path": "LICENSE",
+          "size_bytes": 138,
+          "type": "file",
+          "oid": "e658a025f3971086991d508aaaa9c89f1c489cd3"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/ZY-Galaxy/hf_rssr_fr3_data",
+      "hub_api_url": "https://huggingface.co/api/datasets/ZY-Galaxy/hf_rssr_fr3_data/revision/c7f06352c03d1d5f30fe7eebca8548f9dfab3735",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 40,
+      "repo_id": "chrisvoncsefalvay/1000lungs",
+      "publisher": "chrisvoncsefalvay",
+      "revision": "771117536412dd5fca6badfbaa458a188cf0e6cc",
+      "created_at": "2026-06-17T12:43:11.000Z",
+      "modified_at": "2026-06-26T09:19:12.000Z",
+      "downloads_30d": 9306,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 1,
+      "hub_license_declaration": "openmdw-1.1",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "task_categories:image-to-video",
+        "license:openmdw-1.1",
+        "size_categories:1K<n<10K",
+        "modality:image",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "doi:10.57967/hf/9209",
+        "region:us",
+        "lerobot",
+        "open-h",
+        "synthetic",
+        "bronchoscopy",
+        "maisi",
+        "nv-generate",
+        "rflow-ct",
+        "synairg",
+        "controlnet",
+        "pbr",
+        "tum"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/chrisvoncsefalvay/1000lungs",
+      "hub_api_url": "https://huggingface.co/api/datasets/chrisvoncsefalvay/1000lungs/revision/771117536412dd5fca6badfbaa458a188cf0e6cc",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 41,
+      "repo_id": "fastwalker1118/embodiedclaw_data",
+      "publisher": "fastwalker1118",
+      "revision": "78250b780a1df3e5460ace885d102b41337596fd",
+      "created_at": "2026-08-20T16:54:42.000Z",
+      "modified_at": "2026-11-23T07:59:14.000Z",
+      "downloads_30d": 9260,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "apache-2.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:apache-2.0",
+        "region:us",
+        "behavior-1k",
+        "robot-rollouts",
+        "failure-recovery",
+        "lerobot"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/fastwalker1118/embodiedclaw_data",
+      "hub_api_url": "https://huggingface.co/api/datasets/fastwalker1118/embodiedclaw_data/revision/78250b780a1df3e5460ace885d102b41337596fd",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 42,
+      "repo_id": "SingleBicycle/tacwam-wetlab-tasks",
+      "publisher": "SingleBicycle",
+      "revision": "936e4bd33fa3b5fae74fd07030782c231ace3b29",
+      "created_at": "2026-09-03T22:36:23.000Z",
+      "modified_at": "2026-11-05T02:57:55.000Z",
+      "downloads_30d": 9090,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "cc-by-nc-4.0",
+      "gated": "manual",
+      "tags": [
+        "task_categories:robotics",
+        "license:cc-by-nc-4.0",
+        "region:us",
+        "robotics",
+        "imitation-learning",
+        "teleoperation",
+        "tactile",
+        "dexterous-hand",
+        "lerobot"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/SingleBicycle/tacwam-wetlab-tasks",
+      "hub_api_url": "https://huggingface.co/api/datasets/SingleBicycle/tacwam-wetlab-tasks/revision/936e4bd33fa3b5fae74fd07030782c231ace3b29",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 43,
+      "repo_id": "VR-VLA/EgoDex-Retarget-16robot",
+      "publisher": "VR-VLA",
+      "revision": "eaece1f0da1c299228934578f425e769bcfa5117",
+      "created_at": "2026-09-09T03:05:57.000Z",
+      "modified_at": "2026-11-02T18:11:41.000Z",
+      "downloads_30d": 9060,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "other",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "license:other",
+        "modality:video",
+        "region:us",
+        "egocentric",
+        "egodex",
+        "retargeting",
+        "lerobot"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/VR-VLA/EgoDex-Retarget-16robot",
+      "hub_api_url": "https://huggingface.co/api/datasets/VR-VLA/EgoDex-Retarget-16robot/revision/eaece1f0da1c299228934578f425e769bcfa5117",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 44,
+      "repo_id": "MINT-SJTU/LA-33K-V",
+      "publisher": "MINT-SJTU",
+      "revision": "b5fbafaf884b7a2c51ce39b6c38a03fbfea72f67",
+      "created_at": "2026-07-14T07:03:39.000Z",
+      "modified_at": "2026-07-15T08:19:58.000Z",
+      "downloads_30d": 9053,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "mit",
+      "gated": false,
+      "tags": [
+        "language:en",
+        "license:mit",
+        "size_categories:10K<n<100K",
+        "arxiv:2606.27295",
+        "region:us",
+        "robotics",
+        "robot-learning",
+        "vision-language-action",
+        "language-action",
+        "imitation-learning",
+        "lerobot",
+        "droid"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/MINT-SJTU/LA-33K-V",
+      "hub_api_url": "https://huggingface.co/api/datasets/MINT-SJTU/LA-33K-V/revision/b5fbafaf884b7a2c51ce39b6c38a03fbfea72f67",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 45,
+      "repo_id": "OpenZerith/Zerith-H1-1K",
+      "publisher": "OpenZerith",
+      "revision": "466c26f7a662a67103c28f2a3919a2cdf66e0b41",
+      "created_at": "2026-10-08T13:50:00.000Z",
+      "modified_at": "2026-12-08T14:07:32.000Z",
+      "downloads_30d": 8952,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 4,
+      "hub_license_declaration": "cc-by-nc-sa-4.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "language:zh",
+        "license:cc-by-nc-sa-4.0",
+        "modality:video",
+        "modality:timeseries",
+        "arxiv:2611.23746",
+        "region:us",
+        "robotics",
+        "embodied-ai",
+        "imitation-learning",
+        "real-world",
+        "multi-task",
+        "lerobot",
+        "video",
+        "timeseries"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/OpenZerith/Zerith-H1-1K",
+      "hub_api_url": "https://huggingface.co/api/datasets/OpenZerith/Zerith-H1-1K/revision/466c26f7a662a67103c28f2a3919a2cdf66e0b41",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 46,
+      "repo_id": "nvidia/BridgeData2_LeRobot_v3",
+      "publisher": "nvidia",
+      "revision": "b96f7216e3cff58007884656a81584c857c185ae",
+      "created_at": "2026-04-29T22:08:20.000Z",
+      "modified_at": "2026-06-09T18:29:05.000Z",
+      "downloads_30d": 8795,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 10,
+      "hub_license_declaration": "other",
+      "gated": false,
+      "tags": [
+        "license:other",
+        "size_categories:n<1K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "arxiv:2308.12952",
+        "region:us",
+        "robotics",
+        "robot-learning",
+        "vision-language-action",
+        "bridgedata",
+        "bridge",
+        "lerobot",
+        "LeRobotDataset-v3"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2504,
+          "type": "file",
+          "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 9001,
+          "type": "file",
+          "oid": "9c7c7c50d9fbca1ed1afccb05153bddda2526f2a"
+        },
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "size_bytes": 88306415,
+          "type": "file",
+          "oid": "e16774e43027cae13e8e051b166e730a798ff054"
+        },
+        {
+          "path": "data/chunk-000/file-001.parquet",
+          "size_bytes": 18713577,
+          "type": "file",
+          "oid": "cfaf027a275e77937517b0d16bdef36a3eb4e622"
+        },
+        {
+          "path": "meta/episodes/chunk-000/file-000.parquet",
+          "size_bytes": 68324567,
+          "type": "file",
+          "oid": "5c6a6c9f2e28731b81a57d4390a8c4e77f625433"
+        },
+        {
+          "path": "meta/info.json",
+          "size_bytes": 4120,
+          "type": "file",
+          "oid": "4e66a49ea8fe45f8e7232b65fc38bb8b4a27e5d0"
+        },
+        {
+          "path": "meta/stats.json",
+          "size_bytes": 19991,
+          "type": "file",
+          "oid": "74046d8bc62b7dc32e6f875410f1f638ce7fd342"
+        },
+        {
+          "path": "meta/tasks.parquet",
+          "size_bytes": 573002,
+          "type": "file",
+          "oid": "21dd1a94b6c16305a960fd676ecf8f05314f42eb"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-000.mp4",
+          "size_bytes": 198102322,
+          "type": "file",
+          "oid": "804c188264f64d05a54d617a65f8e64e17ae1ed9"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-001.mp4",
+          "size_bytes": 206122981,
+          "type": "file",
+          "oid": "09b8ac7f8f148fddaacbfbc5951f73dc23984132"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-002.mp4",
+          "size_bytes": 205622259,
+          "type": "file",
+          "oid": "96b4b357ab99997e1ae0e18cb6980d770ca48def"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-003.mp4",
+          "size_bytes": 203552415,
+          "type": "file",
+          "oid": "f5d97dd978aa1d8eae70728b41fa15147ef4741f"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-004.mp4",
+          "size_bytes": 198656280,
+          "type": "file",
+          "oid": "8479f5b11bb93f0880ea70bdaa8595370a478815"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-005.mp4",
+          "size_bytes": 202429948,
+          "type": "file",
+          "oid": "1c45bfee842dcb8cc0e98970c2e1422267b9e79b"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-006.mp4",
+          "size_bytes": 207994551,
+          "type": "file",
+          "oid": "3e3fd6827ae0d6494ea9ab10fe8b2610b358b8df"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-007.mp4",
+          "size_bytes": 198286213,
+          "type": "file",
+          "oid": "db96d894f0d5df58b25f005093d4f9a834a70747"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-008.mp4",
+          "size_bytes": 208807619,
+          "type": "file",
+          "oid": "1a7348c6ccc23c49db6c96084d694d2262122bb6"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-009.mp4",
+          "size_bytes": 204147878,
+          "type": "file",
+          "oid": "5785b93ba44404411c08eb52e755ff5129cca0ea"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-010.mp4",
+          "size_bytes": 209370858,
+          "type": "file",
+          "oid": "781dd21ccaeb056287a19f7626c564ce17a957c2"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-011.mp4",
+          "size_bytes": 204033377,
+          "type": "file",
+          "oid": "c6cc93bd318ca86470bf0b7ef73959a3f8d20f1b"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-012.mp4",
+          "size_bytes": 209592315,
+          "type": "file",
+          "oid": "0718cae292cfbbd503fc89067700969a189beed0"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-013.mp4",
+          "size_bytes": 206481739,
+          "type": "file",
+          "oid": "b51dd2cc2f15f932c91d2cbaa5903544adb4b381"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-014.mp4",
+          "size_bytes": 200101767,
+          "type": "file",
+          "oid": "c2cb094dab3094c531372c9916c0677afc7708de"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-015.mp4",
+          "size_bytes": 204451806,
+          "type": "file",
+          "oid": "b6bb7443b9da9948f5c75b98fb9fdae085c0b2a5"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-016.mp4",
+          "size_bytes": 198940296,
+          "type": "file",
+          "oid": "297d02848de85fba597571ef33e88b7d720c3a6b"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-017.mp4",
+          "size_bytes": 208969698,
+          "type": "file",
+          "oid": "429378113eb4c4005eb7ee2864257bb43c2d9972"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-018.mp4",
+          "size_bytes": 200595321,
+          "type": "file",
+          "oid": "492f86856942be3e7521bfe433c845f7f3c6357e"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-019.mp4",
+          "size_bytes": 205856234,
+          "type": "file",
+          "oid": "92b976eadaadced87ed84e3d1c966e3907f34cd0"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-020.mp4",
+          "size_bytes": 198630930,
+          "type": "file",
+          "oid": "5479bc29caccae18ce0f08422589596cd8984e00"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-021.mp4",
+          "size_bytes": 204776478,
+          "type": "file",
+          "oid": "199cc0ef15ab3fb7f315cd9082e80c9d82555b60"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-022.mp4",
+          "size_bytes": 207299407,
+          "type": "file",
+          "oid": "400c24740343b6418feef18d47e507b90c6f3d0e"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-023.mp4",
+          "size_bytes": 198476973,
+          "type": "file",
+          "oid": "eb826e3c521c3d05a9c65c7759695027ab1fa3c2"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-024.mp4",
+          "size_bytes": 203924888,
+          "type": "file",
+          "oid": "906ba1f8c06b77d1df154d4d4ecf4981c147c406"
+        },
+        {
+          "path": "videos/observation.images.image_0/chunk-000/file-025.mp4",
+          "size_bytes": 197706226,
+          "type": "file",
+          "oid": "46ab8077adc640537d8eb40c763e82b7977012a1"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/nvidia/BridgeData2_LeRobot_v3",
+      "hub_api_url": "https://huggingface.co/api/datasets/nvidia/BridgeData2_LeRobot_v3/revision/b96f7216e3cff58007884656a81584c857c185ae",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 47,
+      "repo_id": "maxenceSUN/RoboMME-10x",
+      "publisher": "maxenceSUN",
+      "revision": "7c931c03d41b40529b62f70ee81f60638daeeada",
+      "created_at": "2026-10-06T05:08:56.000Z",
+      "modified_at": "2026-10-06T10:54:13.000Z",
+      "downloads_30d": 8527,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": null,
+      "gated": false,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "imitation-learning",
+        "lerobot",
+        "video"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/maxenceSUN/RoboMME-10x",
+      "hub_api_url": "https://huggingface.co/api/datasets/maxenceSUN/RoboMME-10x/revision/7c931c03d41b40529b62f70ee81f60638daeeada",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 48,
+      "repo_id": "roaddata-ai/street-robots-crossing-twin",
+      "publisher": "roaddata-ai",
+      "revision": "4550ffe7f6bd6052179e0916da1880a9e1d22720",
+      "created_at": "2026-11-24T12:45:48.000Z",
+      "modified_at": "2026-12-04T14:32:07.000Z",
+      "downloads_30d": 8490,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 0,
+      "hub_license_declaration": "other",
+      "gated": "auto",
+      "tags": [
+        "task_categories:robotics",
+        "license:other",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:3d",
+        "modality:tabular",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "robotics",
+        "humanoid",
+        "delivery-robot",
+        "isaac-sim",
+        "usd",
+        "lerobot",
+        "gr00t",
+        "digital-twin",
+        "physical-ai",
+        "nvidia",
+        "unitree-h1",
+        "nova-carter",
+        "crowd",
+        "pedestrian",
+        "street-crossing",
+        "simulation",
+        "sim-to-real",
+        "video",
+        "usd-scene",
+        "robot-learning",
+        "humanoid-robot",
+        "crowd-navigation"
+      ],
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 2776,
+          "type": "file",
+          "oid": "2bc4d1c3c1d20f7ca4c80a9369aabdaefe0d0c9b"
+        },
+        {
+          "path": "LICENSE.txt",
+          "size_bytes": 2970,
+          "type": "file",
+          "oid": "a72a7a6172d409a8f7b4ad6223ef90d18959ae96"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 14032,
+          "type": "file",
+          "oid": "b6f609a5b5f03b0f1d87a5276fb1d5d22aeaa50d"
+        },
+        {
+          "path": "delivery-robot/LICENSE.txt",
+          "size_bytes": 2807,
+          "type": "file",
+          "oid": "356fbaf926765108e04d5e752885a6cbfda1a086"
+        },
+        {
+          "path": "delivery-robot/README.md",
+          "size_bytes": 11291,
+          "type": "file",
+          "oid": "00a4bc86fe5fe02792e858845cd0548754822210"
+        },
+        {
+          "path": "delivery-robot/crowd/people_plan.npz",
+          "size_bytes": 21371428,
+          "type": "file",
+          "oid": "2663feab0001c26aa68e884830c8de86e31462c4"
+        },
+        {
+          "path": "delivery-robot/examples/delivery_robot_10/crowd_offsets.npz",
+          "size_bytes": 3757,
+          "type": "file",
+          "oid": "2272ccfd4aa23001b606dc72a5ed012528e3fe0b"
+        },
+        {
+          "path": "delivery-robot/examples/delivery_robot_10/robot_camera.mp4",
+          "size_bytes": 6391679,
+          "type": "file",
+          "oid": "b9bdbc44ffcfa99066749d682db9bbf5e735154d"
+        },
+        {
+          "path": "delivery-robot/examples/delivery_robot_10/scorecard.json",
+          "size_bytes": 340,
+          "type": "file",
+          "oid": "e4bb0ad054c6fc05479a68fdc375e278dfd67cd0"
+        },
+        {
+          "path": "delivery-robot/examples/delivery_robot_10/sim_log.json",
+          "size_bytes": 37222,
+          "type": "file",
+          "oid": "9f2a1d4961b6e0fb74e1421e3fe746af74a3c131"
+        },
+        {
+          "path": "delivery-robot/examples/delivery_robot_10/third_person.mp4",
+          "size_bytes": 7110564,
+          "type": "file",
+          "oid": "e8754cf8dc29447eee7787f48db81f8ab6168b3d"
+        },
+        {
+          "path": "delivery-robot/examples/delivery_robot_335/crowd_offsets.npz",
+          "size_bytes": 1155,
+          "type": "file",
+          "oid": "51d9d2252f542031ca7ef3f1b10890d86312e897"
+        },
+        {
+          "path": "delivery-robot/examples/delivery_robot_335/robot_camera.mp4",
+          "size_bytes": 6920903,
+          "type": "file",
+          "oid": "52fb00ab4eb5ecdc9e5d19f0e8d8071851614a36"
+        }
+      ],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/roaddata-ai/street-robots-crossing-twin",
+      "hub_api_url": "https://huggingface.co/api/datasets/roaddata-ai/street-robots-crossing-twin/revision/4550ffe7f6bd6052179e0916da1880a9e1d22720",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "GATED",
+      "access_status": "GATED_UNVERIFIED",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE",
+        "ACCESS_NOT_GRANTED"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights.",
+        "Repository access is gated and authorization has not been recorded."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 49,
+      "repo_id": "snupilab/humanoidtoolbench-teleop",
+      "publisher": "snupilab",
+      "revision": "1ef5be08fb11ce5f9f571f297c46a696a3116cf3",
+      "created_at": "2026-09-06T11:50:45.000Z",
+      "modified_at": "2026-11-19T15:12:23.000Z",
+      "downloads_30d": 8399,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 16,
+      "hub_license_declaration": "cc-by-nc-4.0",
+      "gated": false,
+      "tags": [
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "modality:image",
+        "modality:tabular",
+        "modality:text",
+        "modality:video",
+        "arxiv:2610.02089",
+        "region:us",
+        "robotics",
+        "humanoid",
+        "lerobot",
+        "teleoperation",
+        "arxiv:2610.02089"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/snupilab/humanoidtoolbench-teleop",
+      "hub_api_url": "https://huggingface.co/api/datasets/snupilab/humanoidtoolbench-teleop/revision/1ef5be08fb11ce5f9f571f297c46a696a3116cf3",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    },
+    {
+      "rank": 50,
+      "repo_id": "ExylosAi/table_spill_cleanup_bimanual",
+      "publisher": "ExylosAi",
+      "revision": "4893143d7eae20e6a4aad7ae5580323bc92fde4c",
+      "created_at": "2026-05-05T13:52:21.000Z",
+      "modified_at": "2026-09-02T11:35:58.000Z",
+      "downloads_30d": 7902,
+      "download_window": "Hub reported downloads; API current reporting window (30 days)",
+      "likes": 6,
+      "hub_license_declaration": "apache-2.0",
+      "gated": false,
+      "tags": [
+        "task_categories:robotics",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "modality:video",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "library:lerobot",
+        "region:us",
+        "lerobot",
+        "robot-learning",
+        "imitation-learning",
+        "manipulation",
+        "bimanual-manipulation",
+        "dual-arm",
+        "franka",
+        "spill-cleanup",
+        "multi-view",
+        "video",
+        "depth",
+        "segmentation",
+        "object-poses",
+        "6dof",
+        "end-effector-poses",
+        "synthetic",
+        "domain-randomization",
+        "parquet",
+        "trajectories"
+      ],
+      "files": [],
+      "file_inventory_error": null,
+      "card_url": "https://huggingface.co/datasets/ExylosAi/table_spill_cleanup_bimanual",
+      "hub_api_url": "https://huggingface.co/api/datasets/ExylosAi/table_spill_cleanup_bimanual/revision/4893143d7eae20e6a4aad7ae5580323bc92fde4c",
+      "file_inventory_entries_scanned": 50,
+      "file_inventory_complete": false,
+      "commercial_eligibility": "UNKNOWN",
+      "verdict": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "provenance_status": "UNKNOWN",
+      "reason_codes": [
+        "NO_SOURCE_LICENSE"
+      ],
+      "reasons": [
+        "No verified source-issued dataset terms were supplied; Hub declarations alone do not establish data rights."
+      ],
+      "licenses": [],
+      "evidence": []
+    }
+  ],
+  "source_terms_resolved_count": 1,
+  "commercially_blocked_count": 1,
+  "commercial_eligibility_unknown_count": 49,
+  "complete_file_inventories": 0,
+  "partial_file_inventories": 50
+}

@@ -1,0 +1,1069 @@
+{
+  "observed_at": "2026-12-09T09:00:27.344767+00:00",
+  "query": "https://huggingface.co/api/datasets?filter=lerobot&sort=downloads&direction=-1&limit=50&full=true",
+  "datasets": [
+    {
+      "rank": 1,
+      "repo_id": "agibot-world/AgiBotWorld2026",
+      "revision": "95b159a10305a0385f369aba5d4b16242526d17b",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/agibot-world/AgiBotWorld2026/revision/95b159a10305a0385f369aba5d4b16242526d17b",
+      "dataset_card_url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "NC_BLOCKED",
+      "commercial_eligibility": "NC_BLOCKED",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/agibot-world/AgiBotWorld2026/revision/95b159a10305a0385f369aba5d4b16242526d17b",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        },
+        {
+          "id": "agibot-world-2026-revision-95b159a-dataset-terms",
+          "url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026/resolve/95b159a10305a0385f369aba5d4b16242526d17b/README.md",
+          "title": "AgiBot World 2026 dataset card at audited commit",
+          "authority": "PUBLISHER_STATEMENT",
+          "scope": "DATASET",
+          "observed_at": "2026-12-09T09:32:20.702287Z",
+          "sha256": "31d00119dc85a58b43bd44ffccfab87d2c9cecd7b483aed737b81995d1e0219b",
+          "excerpt": "All the data and code within this repo are licensed under CC BY-NC-SA 4.0.",
+          "section_reference": "License and Citation",
+          "revision": "95b159a10305a0385f369aba5d4b16242526d17b",
+          "verification_status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "repo_id": "axisrobotics/Franka-Datasets-v2",
+      "revision": "04e9492fc1864aabc665540f60f30f5fdb225a2e",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/axisrobotics/Franka-Datasets-v2/revision/04e9492fc1864aabc665540f60f30f5fdb225a2e",
+      "dataset_card_url": "https://huggingface.co/datasets/axisrobotics/Franka-Datasets-v2",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/axisrobotics/Franka-Datasets-v2/revision/04e9492fc1864aabc665540f60f30f5fdb225a2e",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "repo_id": "DAGroup-PKU/Open-HumanWAM-50K",
+      "revision": "9da483ca2e22fcd936e9f92da91806cf4de7a899",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/DAGroup-PKU/Open-HumanWAM-50K/revision/9da483ca2e22fcd936e9f92da91806cf4de7a899",
+      "dataset_card_url": "https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/DAGroup-PKU/Open-HumanWAM-50K/revision/9da483ca2e22fcd936e9f92da91806cf4de7a899",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "repo_id": "HubLabs/HubEgo-100K",
+      "revision": "0bb57e706285b299d3dff9a0082f48cb3882ba79",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/HubLabs/HubEgo-100K/revision/0bb57e706285b299d3dff9a0082f48cb3882ba79",
+      "dataset_card_url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/HubLabs/HubEgo-100K/revision/0bb57e706285b299d3dff9a0082f48cb3882ba79",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "repo_id": "Sharpa-Robotics/SharpaDex-v1.0",
+      "revision": "549f933019c4bbe0c7fe3788c8a1a1005b88d9ef",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/Sharpa-Robotics/SharpaDex-v1.0/revision/549f933019c4bbe0c7fe3788c8a1a1005b88d9ef",
+      "dataset_card_url": "https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/Sharpa-Robotics/SharpaDex-v1.0/revision/549f933019c4bbe0c7fe3788c8a1a1005b88d9ef",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "repo_id": "challenge-2026/challenge_data",
+      "revision": "3ea5d89d6ad6025841c736ecab6d7ab931fd87cf",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/challenge-2026/challenge_data/revision/3ea5d89d6ad6025841c736ecab6d7ab931fd87cf",
+      "dataset_card_url": "https://huggingface.co/datasets/challenge-2026/challenge_data",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/challenge-2026/challenge_data/revision/3ea5d89d6ad6025841c736ecab6d7ab931fd87cf",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "repo_id": "behavior-1k/2026-challenge-demos",
+      "revision": "4f50b44796641a4d526a19d9aeadc8aa51e2f2c2",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/behavior-1k/2026-challenge-demos/revision/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2",
+      "dataset_card_url": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/behavior-1k/2026-challenge-demos/revision/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "repo_id": "flex-pi/robotwin_3d",
+      "revision": "bee164afe94041d8c3d7dd1203725c41163fc3f4",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/flex-pi/robotwin_3d/revision/bee164afe94041d8c3d7dd1203725c41163fc3f4",
+      "dataset_card_url": "https://huggingface.co/datasets/flex-pi/robotwin_3d",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/flex-pi/robotwin_3d/revision/bee164afe94041d8c3d7dd1203725c41163fc3f4",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "repo_id": "Cyan666/HandsOn-Datasets",
+      "revision": "7e19e2675464ebff9742923b20267e5af5ad645e",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/Cyan666/HandsOn-Datasets/revision/7e19e2675464ebff9742923b20267e5af5ad645e",
+      "dataset_card_url": "https://huggingface.co/datasets/Cyan666/HandsOn-Datasets",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/Cyan666/HandsOn-Datasets/revision/7e19e2675464ebff9742923b20267e5af5ad645e",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "repo_id": "simple-world-lab/HiFi-UMI-2K",
+      "revision": "a53b7b5784afdd50b2fda9195c9f724ef75ffdaf",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/simple-world-lab/HiFi-UMI-2K/revision/a53b7b5784afdd50b2fda9195c9f724ef75ffdaf",
+      "dataset_card_url": "https://huggingface.co/datasets/simple-world-lab/HiFi-UMI-2K",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/simple-world-lab/HiFi-UMI-2K/revision/a53b7b5784afdd50b2fda9195c9f724ef75ffdaf",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "repo_id": "nvidia/PhysicalAI-Human-1M-100K",
+      "revision": "7e312e654818d1e0d3ebec3b78e50ee833b429f8",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/nvidia/PhysicalAI-Human-1M-100K/revision/7e312e654818d1e0d3ebec3b78e50ee833b429f8",
+      "dataset_card_url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/nvidia/PhysicalAI-Human-1M-100K/revision/7e312e654818d1e0d3ebec3b78e50ee833b429f8",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "repo_id": "andlyu/Public-YAM-runs",
+      "revision": "27a8091769ae770d0ce4277511d79baa48160081",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/andlyu/Public-YAM-runs/revision/27a8091769ae770d0ce4277511d79baa48160081",
+      "dataset_card_url": "https://huggingface.co/datasets/andlyu/Public-YAM-runs",
+      "file_inventory_count": 2,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/andlyu/Public-YAM-runs/revision/27a8091769ae770d0ce4277511d79baa48160081",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "repo_id": "behavior-spatial-benchmark/BEHAVIOR-Spatial",
+      "revision": "c323605279bd211cbc658e18634aecaae9c3371a",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/behavior-spatial-benchmark/BEHAVIOR-Spatial/revision/c323605279bd211cbc658e18634aecaae9c3371a",
+      "dataset_card_url": "https://huggingface.co/datasets/behavior-spatial-benchmark/BEHAVIOR-Spatial",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/behavior-spatial-benchmark/BEHAVIOR-Spatial/revision/c323605279bd211cbc658e18634aecaae9c3371a",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "repo_id": "nvidia/video-to-data-robot-dexterity-task-library-and-dataset",
+      "revision": "2376c2eb477685ac5da47d3b634fbed31c0ccef5",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/nvidia/video-to-data-robot-dexterity-task-library-and-dataset/revision/2376c2eb477685ac5da47d3b634fbed31c0ccef5",
+      "dataset_card_url": "https://huggingface.co/datasets/nvidia/video-to-data-robot-dexterity-task-library-and-dataset",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/nvidia/video-to-data-robot-dexterity-task-library-and-dataset/revision/2376c2eb477685ac5da47d3b634fbed31c0ccef5",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "repo_id": "lerobot/abc_130k_v3_train",
+      "revision": "68651e4929d9fb00f798937b2d62617cab5c771d",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/lerobot/abc_130k_v3_train/revision/68651e4929d9fb00f798937b2d62617cab5c771d",
+      "dataset_card_url": "https://huggingface.co/datasets/lerobot/abc_130k_v3_train",
+      "file_inventory_count": 1,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/lerobot/abc_130k_v3_train/revision/68651e4929d9fb00f798937b2d62617cab5c771d",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "repo_id": "OpenGalaxea/Galaxea-Open-World-Dataset",
+      "revision": "df670d8dc3f2b369f55d28a3428b8639f0dab37d",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/OpenGalaxea/Galaxea-Open-World-Dataset/revision/df670d8dc3f2b369f55d28a3428b8639f0dab37d",
+      "dataset_card_url": "https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset",
+      "file_inventory_count": 49,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/OpenGalaxea/Galaxea-Open-World-Dataset/revision/df670d8dc3f2b369f55d28a3428b8639f0dab37d",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "repo_id": "AmurBear/SUDA-400K",
+      "revision": "f563b5d32c7529acb75554684dd589d64dd7335b",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/AmurBear/SUDA-400K/revision/f563b5d32c7529acb75554684dd589d64dd7335b",
+      "dataset_card_url": "https://huggingface.co/datasets/AmurBear/SUDA-400K",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/AmurBear/SUDA-400K/revision/f563b5d32c7529acb75554684dd589d64dd7335b",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "repo_id": "X-Humanoid/RoboGene",
+      "revision": "d83ccea7ceffd0fc0ef1fd22f7cb95d1b720a147",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/X-Humanoid/RoboGene/revision/d83ccea7ceffd0fc0ef1fd22f7cb95d1b720a147",
+      "dataset_card_url": "https://huggingface.co/datasets/X-Humanoid/RoboGene",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/X-Humanoid/RoboGene/revision/d83ccea7ceffd0fc0ef1fd22f7cb95d1b720a147",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "repo_id": "typoverflow/abc_130k_train",
+      "revision": "c09e27957c0bd65484fa800561502c212f4499b9",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/typoverflow/abc_130k_train/revision/c09e27957c0bd65484fa800561502c212f4499b9",
+      "dataset_card_url": "https://huggingface.co/datasets/typoverflow/abc_130k_train",
+      "file_inventory_count": 1,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/typoverflow/abc_130k_train/revision/c09e27957c0bd65484fa800561502c212f4499b9",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "repo_id": "airoa-org/airoa-moma-5k",
+      "revision": "2681f223af815be0465189103f198ae97cd694c3",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/airoa-org/airoa-moma-5k/revision/2681f223af815be0465189103f198ae97cd694c3",
+      "dataset_card_url": "https://huggingface.co/datasets/airoa-org/airoa-moma-5k",
+      "file_inventory_count": 29,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/airoa-org/airoa-moma-5k/revision/2681f223af815be0465189103f198ae97cd694c3",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "repo_id": "NeoteAIEmbodied/OpenNeoData",
+      "revision": "cd440d2b9bba9fed7bf30c4040c22ee14ca52aa0",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/NeoteAIEmbodied/OpenNeoData/revision/cd440d2b9bba9fed7bf30c4040c22ee14ca52aa0",
+      "dataset_card_url": "https://huggingface.co/datasets/NeoteAIEmbodied/OpenNeoData",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/NeoteAIEmbodied/OpenNeoData/revision/cd440d2b9bba9fed7bf30c4040c22ee14ca52aa0",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "repo_id": "LightwheelAI/EgoDemo",
+      "revision": "407b960db2fe1c91b75854848d49c5cf920f68b9",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/LightwheelAI/EgoDemo/revision/407b960db2fe1c91b75854848d49c5cf920f68b9",
+      "dataset_card_url": "https://huggingface.co/datasets/LightwheelAI/EgoDemo",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/LightwheelAI/EgoDemo/revision/407b960db2fe1c91b75854848d49c5cf920f68b9",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "repo_id": "lerobot/abc_130k_v3_smoke",
+      "revision": "b342a0ff262195d49bae3eece6e3f40c6e1dbe15",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/lerobot/abc_130k_v3_smoke/revision/b342a0ff262195d49bae3eece6e3f40c6e1dbe15",
+      "dataset_card_url": "https://huggingface.co/datasets/lerobot/abc_130k_v3_smoke",
+      "file_inventory_count": 25,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/lerobot/abc_130k_v3_smoke/revision/b342a0ff262195d49bae3eece6e3f40c6e1dbe15",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "repo_id": "ZibinDong/droid_3d",
+      "revision": "825e783a477bce939ee3eb4599d129091e779843",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/ZibinDong/droid_3d/revision/825e783a477bce939ee3eb4599d129091e779843",
+      "dataset_card_url": "https://huggingface.co/datasets/ZibinDong/droid_3d",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/ZibinDong/droid_3d/revision/825e783a477bce939ee3eb4599d129091e779843",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "repo_id": "hzxie/DOM",
+      "revision": "72b2414944e4cb549d7da694e551ce29442c8ca7",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/hzxie/DOM/revision/72b2414944e4cb549d7da694e551ce29442c8ca7",
+      "dataset_card_url": "https://huggingface.co/datasets/hzxie/DOM",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/hzxie/DOM/revision/72b2414944e4cb549d7da694e551ce29442c8ca7",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "repo_id": "x-square-robot/X2Real-Dataset",
+      "revision": "5a741385f9f196073cfe163b0f25033025e383a6",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/x-square-robot/X2Real-Dataset/revision/5a741385f9f196073cfe163b0f25033025e383a6",
+      "dataset_card_url": "https://huggingface.co/datasets/x-square-robot/X2Real-Dataset",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/x-square-robot/X2Real-Dataset/revision/5a741385f9f196073cfe163b0f25033025e383a6",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "repo_id": "airoa-org/yubi-corl2026-umi-arena-02-2k1",
+      "revision": "114239f61aa4afcb85fb6bc0705d2fafc64dd4a4",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/airoa-org/yubi-corl2026-umi-arena-02-2k1/revision/114239f61aa4afcb85fb6bc0705d2fafc64dd4a4",
+      "dataset_card_url": "https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-02-2k1",
+      "file_inventory_count": 15,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/airoa-org/yubi-corl2026-umi-arena-02-2k1/revision/114239f61aa4afcb85fb6bc0705d2fafc64dd4a4",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "repo_id": "afhwoinavsnvo/RoboTwin-Clean-TCP-PoseState-XYZW",
+      "revision": "26ffc0a00511d9bb49ada67487feba0594e60f10",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/afhwoinavsnvo/RoboTwin-Clean-TCP-PoseState-XYZW/revision/26ffc0a00511d9bb49ada67487feba0594e60f10",
+      "dataset_card_url": "https://huggingface.co/datasets/afhwoinavsnvo/RoboTwin-Clean-TCP-PoseState-XYZW",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/afhwoinavsnvo/RoboTwin-Clean-TCP-PoseState-XYZW/revision/26ffc0a00511d9bb49ada67487feba0594e60f10",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "repo_id": "Robbyant-Research/BiDex-100",
+      "revision": "ca846b94d51302387cc6a32e124b1e38834d1974",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/Robbyant-Research/BiDex-100/revision/ca846b94d51302387cc6a32e124b1e38834d1974",
+      "dataset_card_url": "https://huggingface.co/datasets/Robbyant-Research/BiDex-100",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/Robbyant-Research/BiDex-100/revision/ca846b94d51302387cc6a32e124b1e38834d1974",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "repo_id": "HuggingFaceVLA/community_dataset_v1",
+      "revision": "9aec91fdb060ef116fb200abb17e3c0994147c80",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/HuggingFaceVLA/community_dataset_v1/revision/9aec91fdb060ef116fb200abb17e3c0994147c80",
+      "dataset_card_url": "https://huggingface.co/datasets/HuggingFaceVLA/community_dataset_v1",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/HuggingFaceVLA/community_dataset_v1/revision/9aec91fdb060ef116fb200abb17e3c0994147c80",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "repo_id": "VLABench/vlabench_primitive_pretrain_lerobot",
+      "revision": "aaa042a8ffb56c931ad738bd220c0c944d8479e7",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/VLABench/vlabench_primitive_pretrain_lerobot/revision/aaa042a8ffb56c931ad738bd220c0c944d8479e7",
+      "dataset_card_url": "https://huggingface.co/datasets/VLABench/vlabench_primitive_pretrain_lerobot",
+      "file_inventory_count": 23,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/VLABench/vlabench_primitive_pretrain_lerobot/revision/aaa042a8ffb56c931ad738bd220c0c944d8479e7",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "repo_id": "airoa-org/yubi-corl2026-umi-arena-03-2k0",
+      "revision": "19a8101b356747108fa62974842b244da668ef8e",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/airoa-org/yubi-corl2026-umi-arena-03-2k0/revision/19a8101b356747108fa62974842b244da668ef8e",
+      "dataset_card_url": "https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-03-2k0",
+      "file_inventory_count": 19,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/airoa-org/yubi-corl2026-umi-arena-03-2k0/revision/19a8101b356747108fa62974842b244da668ef8e",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "repo_id": "GensPI/Motubrain-Astribot-S1",
+      "revision": "b3156ad873de3af96a2f6b54cabbbcf4ad6d4792",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/GensPI/Motubrain-Astribot-S1/revision/b3156ad873de3af96a2f6b54cabbbcf4ad6d4792",
+      "dataset_card_url": "https://huggingface.co/datasets/GensPI/Motubrain-Astribot-S1",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/GensPI/Motubrain-Astribot-S1/revision/b3156ad873de3af96a2f6b54cabbbcf4ad6d4792",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "repo_id": "IliaLarchenko/behavior_224_rgb",
+      "revision": "3eae73d6cf2e9d513a8b835b72c934ab459e66fe",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/IliaLarchenko/behavior_224_rgb/revision/3eae73d6cf2e9d513a8b835b72c934ab459e66fe",
+      "dataset_card_url": "https://huggingface.co/datasets/IliaLarchenko/behavior_224_rgb",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/IliaLarchenko/behavior_224_rgb/revision/3eae73d6cf2e9d513a8b835b72c934ab459e66fe",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "repo_id": "BodenAI/RW-RL-HIL-Dataset",
+      "revision": "9290f5a96dc91ea58256e81d9ce2dd9621890b51",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/BodenAI/RW-RL-HIL-Dataset/revision/9290f5a96dc91ea58256e81d9ce2dd9621890b51",
+      "dataset_card_url": "https://huggingface.co/datasets/BodenAI/RW-RL-HIL-Dataset",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/BodenAI/RW-RL-HIL-Dataset/revision/9290f5a96dc91ea58256e81d9ce2dd9621890b51",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "repo_id": "GammaRobotics/LocoManiLab",
+      "revision": "c046046d93583255fdd4643cb094f76434e4ae2f",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/GammaRobotics/LocoManiLab/revision/c046046d93583255fdd4643cb094f76434e4ae2f",
+      "dataset_card_url": "https://huggingface.co/datasets/GammaRobotics/LocoManiLab",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/GammaRobotics/LocoManiLab/revision/c046046d93583255fdd4643cb094f76434e4ae2f",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "repo_id": "OpenMOSS-Team/robodojo-lerobot-v3.0",
+      "revision": "9724a6f5f2dca85b3c0116f376475e8073bdf329",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/OpenMOSS-Team/robodojo-lerobot-v3.0/revision/9724a6f5f2dca85b3c0116f376475e8073bdf329",
+      "dataset_card_url": "https://huggingface.co/datasets/OpenMOSS-Team/robodojo-lerobot-v3.0",
+      "file_inventory_count": 38,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/OpenMOSS-Team/robodojo-lerobot-v3.0/revision/9724a6f5f2dca85b3c0116f376475e8073bdf329",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "repo_id": "jhaworth/SutureBot2",
+      "revision": "ad1d4a9bb7249ceb0309935bdd915e5b4ed122cf",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/jhaworth/SutureBot2/revision/ad1d4a9bb7249ceb0309935bdd915e5b4ed122cf",
+      "dataset_card_url": "https://huggingface.co/datasets/jhaworth/SutureBot2",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/jhaworth/SutureBot2/revision/ad1d4a9bb7249ceb0309935bdd915e5b4ed122cf",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "repo_id": "ZY-Galaxy/hf_rssr_fr3_data",
+      "revision": "c7f06352c03d1d5f30fe7eebca8548f9dfab3735",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/ZY-Galaxy/hf_rssr_fr3_data/revision/c7f06352c03d1d5f30fe7eebca8548f9dfab3735",
+      "dataset_card_url": "https://huggingface.co/datasets/ZY-Galaxy/hf_rssr_fr3_data",
+      "file_inventory_count": 2,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/ZY-Galaxy/hf_rssr_fr3_data/revision/c7f06352c03d1d5f30fe7eebca8548f9dfab3735",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "repo_id": "chrisvoncsefalvay/1000lungs",
+      "revision": "771117536412dd5fca6badfbaa458a188cf0e6cc",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/chrisvoncsefalvay/1000lungs/revision/771117536412dd5fca6badfbaa458a188cf0e6cc",
+      "dataset_card_url": "https://huggingface.co/datasets/chrisvoncsefalvay/1000lungs",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/chrisvoncsefalvay/1000lungs/revision/771117536412dd5fca6badfbaa458a188cf0e6cc",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "repo_id": "fastwalker1118/embodiedclaw_data",
+      "revision": "78250b780a1df3e5460ace885d102b41337596fd",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/fastwalker1118/embodiedclaw_data/revision/78250b780a1df3e5460ace885d102b41337596fd",
+      "dataset_card_url": "https://huggingface.co/datasets/fastwalker1118/embodiedclaw_data",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/fastwalker1118/embodiedclaw_data/revision/78250b780a1df3e5460ace885d102b41337596fd",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "repo_id": "SingleBicycle/tacwam-wetlab-tasks",
+      "revision": "936e4bd33fa3b5fae74fd07030782c231ace3b29",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/SingleBicycle/tacwam-wetlab-tasks/revision/936e4bd33fa3b5fae74fd07030782c231ace3b29",
+      "dataset_card_url": "https://huggingface.co/datasets/SingleBicycle/tacwam-wetlab-tasks",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/SingleBicycle/tacwam-wetlab-tasks/revision/936e4bd33fa3b5fae74fd07030782c231ace3b29",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "repo_id": "VR-VLA/EgoDex-Retarget-16robot",
+      "revision": "eaece1f0da1c299228934578f425e769bcfa5117",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/VR-VLA/EgoDex-Retarget-16robot/revision/eaece1f0da1c299228934578f425e769bcfa5117",
+      "dataset_card_url": "https://huggingface.co/datasets/VR-VLA/EgoDex-Retarget-16robot",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/VR-VLA/EgoDex-Retarget-16robot/revision/eaece1f0da1c299228934578f425e769bcfa5117",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "repo_id": "MINT-SJTU/LA-33K-V",
+      "revision": "b5fbafaf884b7a2c51ce39b6c38a03fbfea72f67",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/MINT-SJTU/LA-33K-V/revision/b5fbafaf884b7a2c51ce39b6c38a03fbfea72f67",
+      "dataset_card_url": "https://huggingface.co/datasets/MINT-SJTU/LA-33K-V",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/MINT-SJTU/LA-33K-V/revision/b5fbafaf884b7a2c51ce39b6c38a03fbfea72f67",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "repo_id": "OpenZerith/Zerith-H1-1K",
+      "revision": "466c26f7a662a67103c28f2a3919a2cdf66e0b41",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/OpenZerith/Zerith-H1-1K/revision/466c26f7a662a67103c28f2a3919a2cdf66e0b41",
+      "dataset_card_url": "https://huggingface.co/datasets/OpenZerith/Zerith-H1-1K",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/OpenZerith/Zerith-H1-1K/revision/466c26f7a662a67103c28f2a3919a2cdf66e0b41",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "repo_id": "nvidia/BridgeData2_LeRobot_v3",
+      "revision": "b96f7216e3cff58007884656a81584c857c185ae",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/nvidia/BridgeData2_LeRobot_v3/revision/b96f7216e3cff58007884656a81584c857c185ae",
+      "dataset_card_url": "https://huggingface.co/datasets/nvidia/BridgeData2_LeRobot_v3",
+      "file_inventory_count": 34,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/nvidia/BridgeData2_LeRobot_v3/revision/b96f7216e3cff58007884656a81584c857c185ae",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "repo_id": "maxenceSUN/RoboMME-10x",
+      "revision": "7c931c03d41b40529b62f70ee81f60638daeeada",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/maxenceSUN/RoboMME-10x/revision/7c931c03d41b40529b62f70ee81f60638daeeada",
+      "dataset_card_url": "https://huggingface.co/datasets/maxenceSUN/RoboMME-10x",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/maxenceSUN/RoboMME-10x/revision/7c931c03d41b40529b62f70ee81f60638daeeada",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "repo_id": "roaddata-ai/street-robots-crossing-twin",
+      "revision": "4550ffe7f6bd6052179e0916da1880a9e1d22720",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/roaddata-ai/street-robots-crossing-twin/revision/4550ffe7f6bd6052179e0916da1880a9e1d22720",
+      "dataset_card_url": "https://huggingface.co/datasets/roaddata-ai/street-robots-crossing-twin",
+      "file_inventory_count": 13,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "GATED",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "GATED_UNVERIFIED",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/roaddata-ai/street-robots-crossing-twin/revision/4550ffe7f6bd6052179e0916da1880a9e1d22720",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "repo_id": "snupilab/humanoidtoolbench-teleop",
+      "revision": "1ef5be08fb11ce5f9f571f297c46a696a3116cf3",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/snupilab/humanoidtoolbench-teleop/revision/1ef5be08fb11ce5f9f571f297c46a696a3116cf3",
+      "dataset_card_url": "https://huggingface.co/datasets/snupilab/humanoidtoolbench-teleop",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/snupilab/humanoidtoolbench-teleop/revision/1ef5be08fb11ce5f9f571f297c46a696a3116cf3",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "repo_id": "ExylosAi/table_spill_cleanup_bimanual",
+      "revision": "4893143d7eae20e6a4aad7ae5580323bc92fde4c",
+      "hub_metadata_url": "https://huggingface.co/api/datasets/ExylosAi/table_spill_cleanup_bimanual/revision/4893143d7eae20e6a4aad7ae5580323bc92fde4c",
+      "dataset_card_url": "https://huggingface.co/datasets/ExylosAi/table_spill_cleanup_bimanual",
+      "file_inventory_count": 0,
+      "file_inventory_complete": false,
+      "file_inventory_error": null,
+      "verdict": "UNKNOWN",
+      "commercial_eligibility": "UNKNOWN",
+      "access_status": "PUBLIC",
+      "evidence": [
+        {
+          "authority": "REPOSITORY_METADATA",
+          "scope": "UNKNOWN",
+          "url": "https://huggingface.co/api/datasets/ExylosAi/table_spill_cleanup_bimanual/revision/4893143d7eae20e6a4aad7ae5580323bc92fde4c",
+          "supports": "Hub metadata, revision and declaration only; does not establish source licence or lineage"
+        }
+      ]
+    }
+  ]
+}
