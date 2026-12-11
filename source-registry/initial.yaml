@@ -1,0 +1,27 @@
+# Registry of authoritative technical references; entries are discovery starting points,
+# not licensing evidence for any particular dataset.
+sources:
+  - id: huggingface-hub-api
+    kind: metadata-api
+    url: https://huggingface.co/docs/huggingface_hub/en/package_reference/hf_api
+    authority: repository-metadata
+  - id: huggingface-gated-datasets
+    kind: access-policy
+    url: https://huggingface.co/docs/hub/datasets-gated
+    authority: platform-documentation
+  - id: lerobot-dataset-v3
+    kind: format-specification
+    url: https://huggingface.co/docs/lerobot/lerobot-dataset-v3
+    authority: format-documentation
+  - id: spdx-license-list
+    kind: license-identifiers
+    url: https://spdx.org/licenses/
+    authority: identifier-registry
+  - id: rfc8785
+    kind: canonical-json
+    url: https://www.rfc-editor.org/rfc/rfc8785
+    authority: standard
+  - id: rfc8032
+    kind: ed25519
+    url: https://www.rfc-editor.org/rfc/rfc8032
+    authority: standard

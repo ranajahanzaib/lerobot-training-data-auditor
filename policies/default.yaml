@@ -1,0 +1,9 @@
+name: conservative-commercial-v1
+purpose: commercial-training
+rules:
+  - Missing or ambiguous source terms yield UNKNOWN.
+  - Hub licence metadata alone never establishes dataset rights.
+  - Any verified non-commercial constituent source yields INELIGIBLE for that source.
+  - Mixed or conflicting source terms require review; no permissive-term selection.
+  - Gated access is reported independently from licence eligibility.
+  - Dataset-level terms do not imply episode-level provenance.
